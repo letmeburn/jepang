@@ -63,13 +63,13 @@ input[type=search]{padding:.5rem .9rem;border-radius:999px;border:1px solid var(
 .stagebar{position:absolute;left:50%;top:1%;transform:translateX(-50%);width:34%;background:var(--indigo);color:#fff;text-align:center;font-weight:700;border-radius:6px;padding:.25rem;font-size:clamp(.6rem,1.4vw,.9rem)}
 .pl{position:absolute;width:6.2%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;flex-direction:column;color:#fff;font-weight:700;cursor:pointer;font-size:clamp(.6rem,1.6vw,1rem);box-shadow:0 2px 6px rgba(0,0,0,.2);transition:transform .15s}
 .pl:hover{transform:translate(-50%,-50%) scale(1.15)}
-.pl.k{width:7.6%;background:var(--gold);color:var(--indigo)}
+.pl.k{background:var(--gold);color:var(--indigo)}
 .pl.c{background:var(--sakura)}.pl.b{background:var(--ai)}
 .pl small{font-size:.5em;font-weight:600;opacity:.9}
 .penonton{position:absolute;bottom:-2%;left:0;right:0;text-align:center;color:var(--grey);font-weight:700;font-size:.9rem}
 .legend{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1rem 0;font-size:.9rem;color:var(--grey)}
 .legend span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:.35rem;vertical-align:-1px}
-.legend .c:before{background:var(--sakura)}.legend .b:before{background:var(--ai)}.legend .k:before{background:var(--gold)}
+.legend .h:before{background:var(--red)}.legend .u:before{background:#E07B1F}.legend .b:before{background:var(--ai)}.legend .k:before{background:var(--gold)}.legend .s:before{background:#6B6B6B}
 #info{max-width:820px;margin:1rem auto 0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:1rem;min-height:64px;text-align:center}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
 @media(max-width:760px){.two{grid-template-columns:1fr}nav{display:none}}
@@ -99,11 +99,13 @@ th:first-child{border-top-left-radius:12px}th:last-child{border-top-right-radius
 .pl{border:2px solid #fff}
 .pl.k.b,.pl.k.c{background:var(--gold);color:var(--indigo)}
 .pl.s{background:#6B6B6B}
+.pl.h{background:var(--red)}
+.pl.u{background:#E07B1F}
 .pl.k{border-color:#fff3c4}
 #info{font-size:1.05rem;border-left:5px solid var(--red)}
 .btn{background:#fff}
 .ruang{box-shadow:0 6px 18px rgba(30,42,74,.25)}
-@media(max-width:760px){.hero:after{width:260px;height:260px;right:-90px}.pitch{aspect-ratio:auto;min-height:340px}.pl{width:9%}.pl.k{width:11%}section h2{font-size:1.5rem}}
+@media(max-width:760px){.hero:after{width:260px;height:260px;right:-90px}.pitch{aspect-ratio:auto;min-height:340px}.pl{width:9%}section h2{font-size:1.5rem}}
 </style>
 </head>
 <body>
@@ -157,7 +159,7 @@ th:first-child{border-top-left-radius:12px}th:last-child{border-top-right-radius
   <h2>Formasi utama: panah ke bawah</h2>
   <p style="color:var(--grey);margin-bottom:1rem">Klik lingkaran untuk melihat nama dan peran. Ketua di ujung depan, penonton di tiga sisi.</p>
   <div class="pitch" id="pitch"><div class="stagebar">PANGGUNG</div><div class="penonton">PENONTON</div></div>
-  <div class="legend"><span class="c">Cewek</span><span class="b">Cowok</span><span class="k">Ketua</span><span>COS = cosplay · HAPPI = atas hitam, bawah hitam, dan happi</span></div>
+  <div class="legend"><span class="u">Happi Udinus</span><span class="h">Happi Japan Foundation</span><span class="b">Cosplay</span><span class="k">Ketua</span><span class="s">Sensei</span></div>
   <div id="info">Pilih salah satu lingkaran</div>
 </section>
 
@@ -234,7 +236,7 @@ function tick(){const d=target-new Date();if(d<=0){document.getElementById('cd')
 tick();setInterval(tick,60000);
 
 // Data penampil
-const P=[["1","Galoh Zezsira","Happi","cewek","HAPPI"],["2","Elifia Kintania Marsasi","Cosplay (Kobeni)","cewek","COS"],["3","Arshavin Bintang Wibowo","Ketua (Natsuki Subaru)","cowok","KETUA"],["4","Kiky Galang Wijaya Mukti","Cosplay (Yuta)","cowok","COS"],["5","Gian Raisa Putra","Happi","cowok","HAPPI"],["6","Helsa Amara Rayta","Cosplay (Rikka)","cewek","COS"],["7","Marischa Adistya Putri","Cosplay (Asa Mitaka)","cewek","COS"],["8","Cewek kelas 12 (nama belum diisi)","Happi","cewek","HAPPI"],["9","Damar Adithya Pratama","Cosplay (Oyakopon)","cowok","COS"],["10","Muhammad Iqbal C.","Happi","cowok","HAPPI"],["11","Anggia Noviana Putri","Cosplay (Ada Wong), pencatat centang","cewek","COS"],["12","Aprilia Nur Chasa Wulandari","Cosplay (Touko)","cewek","COS"],["13","Adinda Nesha Aizhatrian","Happi","cewek","HAPPI"],["14","Eka Maharani Putri H","Happi","cewek","HAPPI"],["15","Trias Mihida P.","Happi","cowok","HAPPI"],["16","Pandu Satrio Hikmawan","Happi","cowok","HAPPI"],["17","Fikri Nashir Tsaqif","Happi","cowok","HAPPI"],["18","Auliya Nurul Mustofiya","Cosplay (Kaoruko)","cewek","COS"],["19","Silviana Intan Putri Widowan","Cosplay (Bocchi)","cewek","COS"],["20","Neysa Najla Avisa","Cosplay (Miya)","cewek","COS"],["21","Nazwa Azzahra","Happi","cewek","HAPPI"],["22","Lizal Achsannaufal Albar","Happi","cowok","HAPPI"],["23","Rifan Akbar Maulana","Happi, pencatat centang","cowok","HAPPI"],["24","Muhammad Rizki Putra","Happi","cowok","HAPPI"],["25","Alimah Qian Nirmala W.","Happi","cewek","HAPPI"],["26","Naufal Mahendra","Happi","cowok","HAPPI"],["27","Handika Listiyanto","Happi","cowok","HAPPI"],["S1","Nanako (Sensei)","Sensei","cewek","SENSEI"],["S2","Olif (Sensei)","Sensei","cewek","SENSEI"]];
+const P=[["1","Galoh Zezsira","Happi","cewek","HAPPI UDINUS"],["2","Elifia Kintania Marsasi","Cosplay (Kobeni)","cewek","COS"],["3","Arshavin Bintang Wibowo","Ketua (Natsuki Subaru)","cowok","KETUA"],["4","Kiky Galang Wijaya Mukti","Cosplay (Yuta)","cowok","COS"],["5","Gian Raisa Putra","Happi","cowok","HAPPI UDINUS"],["6","Muhammad Iqbal C.","Happi","cowok","HAPPI UDINUS"],["7","Helsa Amara Rayta","Cosplay (Rikka)","cewek","COS"],["8","Marischa Adistya Putri","Cosplay (Asa Mitaka)","cewek","COS"],["9","Damar Adithya Pratama","Cosplay (Oyakopon)","cowok","COS"],["10","Cewek kelas 12 (nama belum diisi)","Happi","cewek","HAPPI UDINUS"],["11","Adinda Nesha Aizhatrian","Happi","cewek","HAPPI"],["12","Eka Maharani Putri H","Happi","cewek","HAPPI"],["13","Anggia Noviana Putri","Cosplay (Ada Wong), pencatat centang","cewek","COS"],["14","Aprilia Nur Chasa Wulandari","Cosplay (Touko)","cewek","COS"],["15","Auliya Nurul Mustofiya","Cosplay (Kaoruko)","cewek","COS"],["16","Nazwa Azzahra","Happi","cewek","HAPPI"],["17","Alimah Qian Nirmala W.","Happi","cewek","HAPPI"],["18","Trias Mihida P.","Happi","cowok","HAPPI"],["19","Pandu Satrio Hikmawan","Happi","cowok","HAPPI"],["20","Fikri Nashir Tsaqif","Happi","cowok","HAPPI"],["21","Silviana Intan Putri Widowan","Cosplay (Bocchi)","cewek","COS"],["22","Neysa Najla Avisa","Cosplay (Miya)","cewek","COS"],["23","Lizal Achsannaufal Albar","Happi","cowok","HAPPI"],["24","Rifan Akbar Maulana","Happi, pencatat centang","cowok","HAPPI"],["25","Muhammad Rizki Putra","Happi","cowok","HAPPI"],["26","Handika Listiyanto","Happi","cowok","HAPPI UDINUS"],["27","Naufal Mahendra","Happi","cowok","HAPPI UDINUS"],["S1","Nanako (Sensei)","Sensei","cewek","SENSEI"],["S2","Olif (Sensei)","Sensei","cewek","SENSEI"]];
 function renderP(f){
  const rows=P.filter(p=>f==='all'||p[3]===f||p[4]===f).map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3]==='cewek'?'Cewek':'Cowok'}</td></tr>`).join('');
  document.getElementById('tp').innerHTML='<tr><th>No</th><th>Nama</th><th>Peran</th><th>Kelamin</th></tr>'+rows;}
@@ -255,13 +257,13 @@ const PG=[['Ketua','部長 · Buchō'],['Wakil ketua','副部長 · Fuku-buchō'
 document.getElementById('pengganti').innerHTML=PG.map((p,i)=>`<div class="card"><span class="tag">${i+1}</span><b>${p[0]}</b><div style="color:var(--grey)">${p[1]}</div></div>`).join('');
 
 // Formasi interaktif
-const FM=[["1",290,430,'H','c'],["2",370,430,'C','c'],["3",450,430,'K','b'],["4",530,430,'C','b'],["5",610,430,'H','b'],["6",290,350,'C','c'],["7",370,350,'C','c'],["8",450,350,'H','c'],["9",530,350,'C','b'],["10",610,350,'H','b'],["11",210,270,'C','c'],["12",290,270,'C','c'],["13",370,270,'H','c'],["14",450,270,'H','c'],["15",530,270,'H','b'],["16",610,270,'H','b'],["17",690,270,'H','b'],["18",210,190,'C','c'],["19",290,190,'C','c'],["20",370,190,'C','c'],["21",450,190,'H','c'],["22",530,190,'H','b'],["23",610,190,'H','b'],["24",690,190,'H','b'],["25",370,110,'H','c'],["26",450,110,'H','b'],["27",530,110,'H','b'],["S1",410,494,'S','c'],["S2",490,494,'S','b']];
+const FM=[["1",290,430,'U','c'],["2",370,430,'C','c'],["3",450,430,'K','b'],["4",530,430,'C','b'],["5",610,430,'U','b'],["6",290,350,'U','b'],["7",370,350,'C','c'],["8",450,350,'C','c'],["9",530,350,'C','b'],["10",610,350,'U','c'],["11",210,270,'H','c'],["12",290,270,'H','c'],["13",370,270,'C','c'],["14",450,270,'C','c'],["15",530,270,'C','c'],["16",610,270,'H','c'],["17",690,270,'H','c'],["18",170,190,'H','b'],["19",250,190,'H','b'],["20",330,190,'H','b'],["21",410,190,'C','c'],["22",490,190,'C','c'],["23",570,190,'H','b'],["24",650,190,'H','b'],["25",730,190,'H','b'],["26",410,110,'U','b'],["27",490,110,'U','b'],["S1",410,494,'S','c'],["S2",490,494,'S','c']];
 const TG={K:'Ketua',C:'Cosplay',H:'Happi',S:'Sensei'};
 const NAME={};P.forEach(p=>NAME[p[0]]=p[1]);
 const pitch=document.getElementById('pitch');
 FM.forEach(([n,px,py,t,g])=>{
  const d=document.createElement('div');
- d.className='pl '+(t==='K'?'k ':'')+(t==='S'?'s':(g==='c'?'c':'b'));
+ d.className='pl '+({K:'k',S:'s',H:'h',U:'u',C:'b'}[t]);
  d.style.left=((450+(px-450)*0.85)/900*100)+'%';
  d.style.top=((5.55-(430-py)*0.011)/7.5*100)+'%';
  d.innerHTML=n+'<small>'+t+'</small>';
