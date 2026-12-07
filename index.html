@@ -128,14 +128,24 @@ footer b{color:var(--indigo)}
   .card{padding:1.05rem}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.lang{display:inline-flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden;flex:0 0 auto}
+.lang button{background:transparent;color:#fff;border:0;padding:.35rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+.lang button.on{background:var(--gold);color:var(--indigo)}
+
+header .wrap{flex-direction:column;align-items:stretch;height:auto;padding:.7rem 1.1rem;gap:.5rem}
+header .wrap>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:.6rem}
+header nav{width:100%;overflow-x:auto;padding-bottom:2px}
+.lang button{padding:.3rem .65rem;font-size:.78rem}
+@media (min-width:821px){header .wrap{flex-direction:row;align-items:center;height:auto}header .wrap>div:first-child{flex:0 0 auto}header nav{width:auto}}
 </style>
 </head>
 <body>
 
 <header><div class="wrap">
-  <div class="brand">Soran Bushi <em>· Kiseki Club</em></div>
+  <div style="display:flex;align-items:center;gap:.8rem"><div class="brand">Soran Bushi <em>· Kiseki Club</em></div><div class="lang" id="lang"><button data-l="ja" class="on">日本語</button><button data-l="id">Indonesia</button></div></div>
   <nav id="nav">
-    <a href="#jadwal">Hitung mundur</a><a href="#acara">Acara</a><a href="#latihan">Latihan</a><a href="#formasi">Formasi</a><a href="#penampil">Penampil</a><a href="#pengurus">Struktur</a><a href="#anggota">Anggota</a><a href="#kostum">Kostum</a>
+    <a href="#jadwal">Hitung mundur</a><a href="#acara">Acara</a><a href="#latihan">Latihan</a><a href="#formasi">Formasi</a><a href="#urutan">Urutan tampil</a><a href="#penampil">Penampil</a><a href="#pengurus">Struktur</a><a href="#anggota">Anggota</a><a href="#kostum">Kostum</a>
   </nav>
 </div></header>
 
@@ -149,13 +159,7 @@ footer b{color:var(--indigo)}
 
 <section id="acara"><div class="wrap">
   <div class="head"><h2><span>Rundown</span>Urutan acara</h2><p>Dibuka dengan tarian, lalu sambutan, pengumuman rekrutmen, dan sesi foto.</p></div>
-  <div class="steps">
-    <div class="step"><div><b>Pembuka: tarian Soran Bushi</b><small>Direkam kamera humas</small></div></div>
-    <div class="step"><div><b>Sambutan ketua</b><small>Promosi dan pendapat tentang Extra Jepang</small></div></div>
-    <div class="step"><div><b>Pengumuman rekrutmen gelombang kedua</b><small>Pendaftaran awal sampai pertengahan Januari, seleksi dan pengangkatan resmi akhir Januari</small></div></div>
-    <div class="step"><div><b>Ngadem di dekat MS</b><small>Jangan berpencar</small></div></div>
-    <div class="step"><div><b>Sesi foto di ruang broadcasting</b><small>Pembentukan pengurus klub, foto resmi</small></div></div>
-  </div>
+  <div class="steps"><div class="step"><div><b>Pembacaan teks: Jepang lalu Indonesia</b><small>Achmad Fahri Hakim (Jepang) dan Shidqi (Indonesia), memakai happi Udinus</small></div></div><div class="step"><div><b>Tarian Soran Bushi</b><small>Direkam kamera humas</small></div></div><div class="step"><div><b>Coswalk (cosplay walk)</b><small>Penampilan cosplay setelah Soran Bushi</small></div></div><div class="step"><div><b>Sambutan ketua</b><small>Promosi dan pendapat tentang Extra Jepang</small></div></div><div class="step"><div><b>Pengumuman rekrutmen gelombang kedua</b><small>Pendaftaran awal sampai pertengahan Januari, seleksi dan pengangkatan resmi akhir Januari</small></div></div><div class="step"><div><b>Ngadem di dekat MS</b><small>Jangan berpencar</small></div></div><div class="step"><div><b>Sesi foto di ruang broadcasting</b><small>Pembentukan pengurus klub, foto resmi</small></div></div></div>
   <div class="grid" style="margin-top:1.2rem">
     <div class="card"><div class="ico">1</div><h3>Sebelum tampil</h3><ul><li>Semua siap 30 sampai 10 menit sebelum acara</li><li>Semua sudah di posisi sesuai susunan</li><li>Tim dokumentasi sudah siap</li><li>Ketua beri aba-aba dan dimulai</li></ul></div>
     <div class="card"><div class="ico">2</div><h3>Urutan awal tarian</h3><ol style="padding-left:1.1rem"><li>Semua sudah di posisi sesuai susunan</li><li>Lanjut rentangkan tangan</li><li>Ketua beri aba-aba "Kamaete" (bersiap), semua tetap diam</li><li>Gerakan awal: <i>[isi sesuai video dan arahan Sensei Olif]</i></li><li>Lagu: <a href="https://youtu.be/zhDZQeCAr8w" target="_blank" rel="noopener">youtu.be/zhDZQeCAr8w</a></li></ol></div>
@@ -190,6 +194,10 @@ footer b{color:var(--indigo)}
   <div id="info"><b>Pilih lingkaran</b><br>Klik salah satu lingkaran untuk melihat nama dan peran.</div>
 </div></section>
 
+<section id="urutan"><div class="wrap">
+  <div class="head"><h2><span>Urutan</span>Urutan penampilan</h2><p>Anime yang sama tampil dalam satu penampilan. 9 penampilan, 12 cosplay.</p></div>
+  <div class="grid"><div class="card"><div class="ico">1</div><h3>Rikka Takanashi</h3><p style="margin-bottom:.5rem"><span class="tag">Love, Chunibyo &amp; Other Delusions</span></p><ul style="list-style:none;padding:0"><li><b>Helsa Amara Rayta</b><br><small>Rikka Takanashi · NIS 26404</small></li></ul></div><div class="card"><div class="ico">2</div><h3>SK8 the Infinity</h3><p style="margin-bottom:.5rem"><span class="tag">SK8 the Infinity</span></p><ul style="list-style:none;padding:0"><li><b>Neysa Najla Avisa</b><br><small>Miya Chinen · NIS 25341</small></li></ul></div><div class="card"><div class="ico">3</div><h3>Jujutsu Kaisen &amp; Bocchi</h3><p style="margin-bottom:.5rem"><span class="tag">Jujutsu Kaisen · Bocchi the Rock!</span></p><ul style="list-style:none;padding:0"><li><b>Silviana Intan Putri Widowan</b><br><small>Hitori Gotoh (Bocchi) · NIS 25417</small></li><li><b>Amelia Zahra Shakila</b><br><small>Sukuna · NIS 24035</small></li><li><b>Kiky Galang Wijaya Mukti</b><br><small>Yuta Okkotsu · NIS 25404</small></li></ul></div><div class="card"><div class="ico">4</div><h3>Bloom Into You</h3><p style="margin-bottom:.5rem"><span class="tag">Bloom Into You</span></p><ul style="list-style:none;padding:0"><li><b>Aprilia Nur Chasa Wulandari</b><br><small>Touko Nanami · NIS 26394</small></li></ul></div><div class="card"><div class="ico">5</div><h3>Chainsaw Man</h3><p style="margin-bottom:.5rem"><span class="tag">Chainsaw Man</span></p><ul style="list-style:none;padding:0"><li><b>Elifia Kintania Marsasi</b><br><small>Kobeni Higashiyama · NIS 26476</small></li><li><b>Marischa Adistya Putri</b><br><small>Asa Mitaka · NIS 26162</small></li></ul></div><div class="card"><div class="ico">6</div><h3>Kaoru Hana wa Rin to Saku</h3><p style="margin-bottom:.5rem"><span class="tag">Kaoru Hana wa Rin to Saku</span></p><ul style="list-style:none;padding:0"><li><b>Auliya Nurul Mustofiya</b><br><small>Kaoruko Waguri · NIS 26466</small></li></ul></div><div class="card"><div class="ico">7</div><h3>Re:Zero</h3><p style="margin-bottom:.5rem"><span class="tag">Re:Zero · Ketua</span></p><ul style="list-style:none;padding:0"><li><b>Arshavin Bintang Wibowo</b><br><small>Natsuki Subaru · NIS 25391</small></li></ul></div><div class="card"><div class="ico">8</div><h3>Resident Evil</h3><p style="margin-bottom:.5rem"><span class="tag">Resident Evil</span></p><ul style="list-style:none;padding:0"><li><b>Anggia Noviana Putri</b><br><small>Ada Wong · NIS 26499</small></li></ul></div><div class="card"><div class="ico">9</div><h3>Attack on Titan</h3><p style="margin-bottom:.5rem"><span class="tag">Attack on Titan</span></p><ul style="list-style:none;padding:0"><li><b>Damar Adithya Pratama</b><br><small>Oyakopon · NIS 26328</small></li></ul></div></div>
+</div></section>
 <section id="penampil"><div class="wrap">
   <div class="head"><h2><span>Penampil</span>Daftar penampil</h2><p>27 penampil dan 2 sensei.</p></div>
   <div class="controls" id="fil">
@@ -244,8 +252,8 @@ footer b{color:var(--indigo)}
 <section id="kostum"><div class="wrap">
   <div class="head"><h2><span>Kostum</span>Peran dan kostum</h2><p>Dress code untuk setiap kelompok penampil.</p></div>
   <div class="grid">
-    <div class="card"><div class="ico">🎌</div><h3>Happi (16 orang)</h3><ul><li>Happi di atas kaos hitam dalaman</li><li>Bawahan hitam</li></ul><span class="tag o">Udinus</span> <span class="tag r">Japan Foundation</span></div>
-    <div class="card"><div class="ico">✦</div><h3>Cosplay (11 orang termasuk ketua)</h3><ul><li>Baju dan celana cosplay</li><li>Wig opsional</li><li>Aksesoris dijaga, terutama barang rental</li><li>Tidak boleh terbuka, panjang sampai lutut</li></ul></div>
+    <div class="card"><div class="ico">🎌</div><h3>Happi (15 orang)</h3><ul><li>Happi di atas atasan hitam</li><li>Bawahan hitam</li></ul><span class="tag o">Udinus</span> <span class="tag r">Japan Foundation</span></div>
+    <div class="card"><div class="ico">✦</div><h3>Cosplay (12 orang termasuk ketua)</h3><ul><li>Baju dan celana cosplay</li><li>Wig opsional</li><li>Aksesoris dijaga, terutama barang rental</li><li>Tidak boleh terbuka, panjang sampai lutut</li></ul></div>
     <div class="card"><div class="ico">✓</div><h3>Tari</h3><ul><li>Semua penampil</li><li>Latihan sesuai jadwal</li><li>Siap di posisi, lalu rentangkan tangan saat aba-aba ketua</li></ul></div>
     <div class="card"><div class="ico">📷</div><h3>Dokumentasi</h3><ul><li>Tidak mengikuti penampilan</li><li>Dokumentasi latihan dan penampilan</li><li>Memastikan semua persiapan terlaksana</li></ul></div>
     <div class="card"><div class="ico">☑</div><h3>Pencatat centang</h3><ul><li>Anggia Noviana Putri (cewek)</li><li>Rifan Akbar Maulana (cowok)</li><li>Mengecek atribut cosplay sebelum tampil</li></ul></div>
@@ -257,8 +265,46 @@ footer b{color:var(--indigo)}
 <button id="top" aria-label="Ke atas">↑</button>
 
 <script>
-const DATA = {"FM": [[1, 290, 430, "U", "c"], [2, 370, 430, "C", "c"], [3, 450, 430, "K", "b"], [4, 530, 430, "C", "b"], [5, 610, 430, "U", "b"], [6, 290, 350, "U", "b"], [7, 370, 350, "C", "c"], [8, 450, 350, "C", "c"], [9, 530, 350, "C", "b"], [10, 610, 350, "U", "c"], [11, 210, 270, "H", "c"], [12, 290, 270, "H", "c"], [13, 370, 270, "C", "c"], [14, 450, 270, "C", "c"], [15, 530, 270, "C", "c"], [16, 610, 270, "H", "c"], [17, 690, 270, "H", "c"], [18, 170, 190, "H", "b"], [19, 250, 190, "H", "b"], [20, 330, 190, "H", "b"], [21, 410, 190, "C", "c"], [22, 490, 190, "C", "c"], [23, 570, 190, "H", "b"], [24, 650, 190, "H", "b"], [25, 730, 190, "H", "b"], [26, 410, 110, "U", "b"], [27, 490, 110, "U", "b"], ["S1", 410, 494, "S", "c"], ["S2", 490, 494, "S", "c"]], "P": [[1, "Galoh Zezsira", "Happi", "cewek", "Happi Udinus", "U"], [2, "Elifia Kintania Marsasi", "Cosplay (Kobeni)", "cewek", "Cosplay", "C"], [3, "Arshavin Bintang Wibowo", "Ketua (Natsuki Subaru)", "cowok", "Ketua", "K"], [4, "Kiky Galang Wijaya Mukti", "Cosplay (Yuta)", "cowok", "Cosplay", "C"], [5, "Gian Raisa Putra", "Happi", "cowok", "Happi Udinus", "U"], [6, "Muhammad Iqbal C.", "Happi", "cowok", "Happi Udinus", "U"], [7, "Helsa Amara Rayta", "Cosplay (Rikka)", "cewek", "Cosplay", "C"], [8, "Marischa Adistya Putri", "Cosplay (Asa Mitaka)", "cewek", "Cosplay", "C"], [9, "Damar Adithya Pratama", "Cosplay (Oyakopon)", "cowok", "Cosplay", "C"], [10, "Cewek kelas 12 (nama belum diisi)", "Happi", "cewek", "Happi Udinus", "U"], [11, "Adinda Nesha Aizhatrian", "Happi", "cewek", "Happi Japan Foundation", "H"], [12, "Eka Maharani Putri H", "Happi", "cewek", "Happi Japan Foundation", "H"], [13, "Anggia Noviana Putri", "Cosplay (Ada Wong), pencatat centang", "cewek", "Cosplay", "C"], [14, "Aprilia Nur Chasa Wulandari", "Cosplay (Touko)", "cewek", "Cosplay", "C"], [15, "Auliya Nurul Mustofiya", "Cosplay (Kaoruko)", "cewek", "Cosplay", "C"], [16, "Nazwa Azzahra", "Happi", "cewek", "Happi Japan Foundation", "H"], [17, "Alimah Qian Nirmala W.", "Happi", "cewek", "Happi Japan Foundation", "H"], [18, "Trias Mihida P.", "Happi", "cowok", "Happi Japan Foundation", "H"], [19, "Pandu Satrio Hikmawan", "Happi", "cowok", "Happi Japan Foundation", "H"], [20, "Fikri Nashir Tsaqif", "Happi", "cowok", "Happi Japan Foundation", "H"], [21, "Silviana Intan Putri Widowan", "Cosplay (Bocchi)", "cewek", "Cosplay", "C"], [22, "Neysa Najla Avisa", "Cosplay (Miya)", "cewek", "Cosplay", "C"], [23, "Lizal Achsannaufal Albar", "Happi", "cowok", "Happi Japan Foundation", "H"], [24, "Rifan Akbar Maulana", "Happi, pencatat centang", "cowok", "Happi Japan Foundation", "H"], [25, "Muhammad Rizki Putra", "Happi", "cowok", "Happi Japan Foundation", "H"], [26, "Handika Listiyanto", "Happi", "cowok", "Happi Udinus", "U"], [27, "Naufal Mahendra", "Happi", "cowok", "Happi Udinus", "U"], ["S1", "Nanako (Sensei)", "Sensei", "cewek", "Sensei", "S"], ["S2", "Olif (Sensei)", "Sensei", "cewek", "Sensei", "S"]]};
+const DATA = {"FM": [[1, 290, 430, "U", "c"], [2, 370, 430, "C", "c"], [3, 450, 430, "K", "b"], [4, 530, 430, "C", "b"], [5, 610, 430, "U", "b"], [6, 290, 350, "U", "b"], [7, 370, 350, "C", "c"], [8, 450, 350, "C", "c"], [9, 530, 350, "C", "b"], [10, 610, 350, "C", "c"], [11, 210, 270, "H", "c"], [12, 290, 270, "H", "c"], [13, 370, 270, "C", "c"], [14, 450, 270, "C", "c"], [15, 530, 270, "C", "c"], [16, 610, 270, "H", "c"], [17, 690, 270, "H", "c"], [18, 170, 190, "H", "b"], [19, 250, 190, "H", "b"], [20, 330, 190, "H", "b"], [21, 410, 190, "C", "c"], [22, 490, 190, "C", "c"], [23, 570, 190, "H", "b"], [24, 650, 190, "H", "b"], [25, 730, 190, "H", "b"], [26, 410, 110, "U", "b"], [27, 490, 110, "U", "b"], ["S1", 410, 494, "S", "c"], ["S2", 490, 494, "S", "c"]], "P": [[1, "Galoh Zezsira", "Happi", "cewek", "Happi Udinus", "U"], [2, "Elifia Kintania Marsasi", "Cosplay (Kobeni)", "cewek", "Cosplay", "C"], [3, "Arshavin Bintang Wibowo", "Ketua (Natsuki Subaru)", "cowok", "Ketua", "K"], [4, "Kiky Galang Wijaya Mukti", "Cosplay (Yuta)", "cowok", "Cosplay", "C"], [5, "Gian Raisa Putra", "Happi", "cowok", "Happi Udinus", "U"], [6, "Muhammad Iqbal C.", "Happi", "cowok", "Happi Udinus", "U"], [7, "Helsa Amara Rayta", "Cosplay (Rikka)", "cewek", "Cosplay", "C"], [8, "Marischa Adistya Putri", "Cosplay (Asa Mitaka)", "cewek", "Cosplay", "C"], [9, "Damar Adithya Pratama", "Cosplay (Oyakopon)", "cowok", "Cosplay", "C"], [10, "Amelia Zahra Shakila", "Cosplay (Sukuna)", "cewek", "Cosplay", "C"], [11, "Adinda Nesha Aizhatrian", "Happi", "cewek", "Happi Japan Foundation", "H"], [12, "Eka Maharani Putri H", "Happi", "cewek", "Happi Japan Foundation", "H"], [13, "Anggia Noviana Putri", "Cosplay (Ada Wong), pencatat centang", "cewek", "Cosplay", "C"], [14, "Aprilia Nur Chasa Wulandari", "Cosplay (Touko)", "cewek", "Cosplay", "C"], [15, "Auliya Nurul Mustofiya", "Cosplay (Kaoruko)", "cewek", "Cosplay", "C"], [16, "Nazwa Azzahra", "Happi", "cewek", "Happi Japan Foundation", "H"], [17, "Alimah Qian Nirmala W.", "Happi", "cewek", "Happi Japan Foundation", "H"], [18, "Trias Mihida P.", "Happi", "cowok", "Happi Japan Foundation", "H"], [19, "Pandu Satrio Hikmawan", "Happi", "cowok", "Happi Japan Foundation", "H"], [20, "Fikri Nashir Tsaqif", "Happi", "cowok", "Happi Japan Foundation", "H"], [21, "Silviana Intan Putri Widowan", "Cosplay (Bocchi)", "cewek", "Cosplay", "C"], [22, "Neysa Najla Avisa", "Cosplay (Miya)", "cewek", "Cosplay", "C"], [23, "Lizal Achsannaufal Albar", "Happi", "cowok", "Happi Japan Foundation", "H"], [24, "Rifan Akbar Maulana", "Happi, pencatat centang", "cowok", "Happi Japan Foundation", "H"], [25, "Muhammad Rizki Putra", "Happi", "cowok", "Happi Japan Foundation", "H"], [26, "Handika Listiyanto", "Happi", "cowok", "Happi Udinus", "U"], [27, "Naufal Mahendra", "Happi", "cowok", "Happi Udinus", "U"], ["S1", "Nanako (Sensei)", "Sensei", "cewek", "Sensei", "S"], ["S2", "Olif (Sensei)", "Sensei", "cewek", "Sensei", "S"], ["R1", "Achmad Fahri Hakim", "Pembaca teks (Jepang), lalu dokumentasi, happi Udinus", "cowok", "Happi Udinus", "U"], ["R2", "Shidqi Jabbar Alauddin", "Pembaca teks (Indonesia), lalu dokumentasi, happi Udinus", "cowok", "Happi Udinus", "U"], ["D1", "Daffa Alifian A'lal Adha", "Dokumentasi, happi Udinus", "cowok", "Happi Udinus", "U"], ["D2", "Yosafat Gilbram Alkatri", "Dokumentasi, happi Udinus", "cowok", "Happi Udinus", "U"]]};
+/* ===== Bahasa: default Jepang ===== */
+const JA = {"Urutan":"出演順","Gerakan awal:":"最初の動き：","[isi sesuai video dan arahan Sensei Olif]":"[動画とOlif先生の指示に合わせて記入]","Lagu:":"曲：","Dokumentasi, happi Udinus":"記録担当（Udinusの法被）","Pembaca teks (Indonesia), happi Udinus":"テキスト読み上げ（インドネシア語）、Udinusの法被","Pembacaan teks: Jepang lalu Indonesia":"テキスト読み上げ：日本語→インドネシア語","Achmad Fahri Hakim (Jepang) dan Shidqi (Indonesia), memakai happi Udinus":"Achmad Fahri Hakim（日本語）と Shidqi（インドネシア語）がUdinusの法被で読み上げ","Coswalk (cosplay walk)":"コスウォーク（コスプレウォーク）","Penampilan cosplay setelah Soran Bushi":"ソーラン節の後のコスプレ披露","Direkam kamera humas":"広報カメラで撮影","Tarian Soran Bushi":"ソーラン節の踊り","Pengumuman rekrutmen gelombang kedua":"第2次部員募集のお知らせ","Happi di atas atasan hitam":"法被の下は黒いトップス","Pembaca teks (Jepang dan Indonesia), happi Udinus":"テキスト読み上げ（日本語・インドネシア語）、Udinusの法被","Pembuka: teks Jepang lalu Indonesia":"オープニング：日本語と日本語訳の朗読","Dibacakan 2 orang dari tim dokumentasi (Daffa dan Yosafat)":"記録チームの2名（Daffa と Yosafat）が朗読","Tarian Soran Bushi":"ソーラン節","Coswalk (cosplay walk)":"コスウォーク（コスプレ・ウォーク）","Penampilan cosplay setelah Soran Bushi":"ソーラン節の後のコスプレ披露","Urutan tampil":"出演順","Urutan penampilan":"出演順","Anime yang sama tampil dalam satu penampilan. 9 penampilan, 12 cosplay.":"同じアニメのキャラは1つの出演にまとめています。9出演・コスプレ12名。","Happi (15 orang)":"法被（15名）","Cosplay (12 orang termasuk ketua)":"コスプレ（部長を含む12名）","Hitung mundur": "カウントダウン", "Acara": "行事", "Latihan": "練習", "Formasi": "フォーメーション", "Penampil": "出演者", "Struktur": "組織", "Anggota": "部員", "Kostum": "衣装", "· Kiseki Club": "· Kiseki Club", "Puncak Classmeet FESTHARA": "FESTHARA クラスミート本番", "Penampilan Extra Jepang": "Extra Jepang 公演", "17 Desember 2026 · SMKN 10 Semarang · Sudah dikoordinasikan dengan OSIS": "2026年12月17日 · SMKN 10 スマラン · OSISと調整済み", "Rundown": "プログラム", "Urutan acara": "プログラムの流れ", "Dibuka dengan tarian, lalu sambutan, pengumuman rekrutmen, dan sesi foto.": "ダンス、挨拶、部員募集のお知らせ、フォトセッションの順で進みます。", "Pembuka: tarian Soran Bushi": "オープニング：ソーラン節", "Direkam kamera humas": "広報カメラで撮影", "Sambutan ketua": "部長の挨拶", "Promosi dan pendapat tentang Extra Jepang": "Extra Jepang の紹介と部長の思い", "Pengumuman rekrutmen gelombang kedua": "第2次部員募集のお知らせ", "Pendaftaran awal sampai pertengahan Januari, seleksi dan pengangkatan resmi akhir Januari": "登録は1月上旬から中旬まで、選考と正式任命は1月下旬", "Ngadem di dekat MS": "MS 付近で休憩", "Jangan berpencar": "ばらばらにならないこと", "Sesi foto di ruang broadcasting": "放送室でのフォト撮影", "Pembentukan pengurus klub, foto resmi": "役員の顔合わせ、公式写真", "Sebelum tampil": "出演前", "Semua siap 30 sampai 10 menit sebelum acara": "本番の30〜10分前に全員準備完了", "Semua sudah di posisi sesuai susunan": "全員が隊形どおりの位置につく", "Tim dokumentasi sudah siap": "記録チームの準備完了", "Ketua beri aba-aba dan dimulai": "部長の号令で開始", "Urutan awal tarian": "踊りの最初の流れ", "Lanjut rentangkan tangan": "そのまま両腕を広げる", "Ketua beri aba-aba \"Kamaete\" (bersiap), semua tetap diam": "部長が「構えて（Kamaete）」と号令、全員動かず待つ", "Gerakan awal: [isi sesuai video dan arahan Sensei Olif]": "最初の動き：[動画と Olif 先生の指示に合わせて記入]", "Setelah tarian": "踊りの後", "Langsung ngadem di dekat MS": "すぐに MS 付近で休む", "Jangan pergi atau berpencar sendiri-sendiri": "勝手に離れたり別行動しないこと", "Jadwal": "スケジュール", "Jadwal latihan": "練習スケジュール", "Jadwal 1 sampai 4 Desember sudah didiskusikan dengan OSIS.": "12月1〜4日の日程はOSISと協議済み。", "Tanggal": "日付", "Waktu": "時間", "Keterangan": "内容", "1 Desember": "12月1日", "Sepulang sekolah": "放課後", "Setelah ujian, istirahat 10 sampai 20 menit, latihan sampai sekitar jam 13.00 sampai 14.00": "試験後、10〜20分休憩してから13時〜14時頃まで練習", "2 sampai 4 Desember": "12月2〜4日", "Latihan lanjut, sudah didiskusikan dengan OSIS": "練習を継続、OSISと協議済み", "9 sampai 11 Desember": "12月9〜11日", "Belum pasti": "未定", "Menunggu konfirmasi": "確認待ち", "14 sampai 16 Desember": "12月14〜16日", "Sepulang sekolah atau saat classmeet": "放課後、またはクラスミート中", "Ruangan latihan masih dicari, koordinasi dengan yayang": "練習場所は調整中、yayang と相談", "17 Desember": "12月17日", "Puncak classmeet": "クラスミート本番", "Penampilan": "出演", "Formasi utama: panah ke bawah": "メインフォーメーション：矢印（下向き）", "Ketuk lingkaran untuk melihat nama dan peran. Penonton ada di tiga sisi.": "円をタップすると名前と役割が見られます。観客は三方向。", "Cosplay": "コスプレ", "Happi Udinus": "法被（Udinus）", "Happi Japan Foundation": "法被（Japan Foundation）", "Ketua": "部長", "Sensei": "先生", "PANGGUNG": "ステージ", "PENONTON": "観客", "PENONTON (tiga sisi)": "観客", "Pilih lingkaran": "円を選択", "Klik salah satu lingkaran untuk melihat nama dan peran.": "いずれかの円をクリックすると名前と役割が表示されます。", "Daftar penampil": "出演者一覧", "27 penampil dan 2 sensei.": "出演者27名と先生2名。", "Semua": "すべて", "Sensei ": "先生", "No": "番号", "Nama": "名前", "Peran": "役割", "Kelamin": "性別", "Struktur pengurus": "役員構成", "Pembina, ketua, dan tiga bagian dengan tugasnya masing-masing.": "顧問、部長、3つの部署とそれぞれの役割。", "Pembina": "顧問", "Sekretaris 1": "書記1", "Wakil ketua": "副部長", "Bendahara 1": "会計1", "Sekretaris 2": "書記2", "Bendahara 2": "会計2", "Sarana prasarana": "施設・備品", "Ketua sarana prasarana": "施設 部長", "Wakil sarana prasarana": "施設 副部長", "Anggota 11 orang": "部員11名", "Seksi humas": "広報部門", "Ketua seksi humas": "広報 部長", "Wakil ketua seksi humas": "広報 副部長", "Anggota 10 orang": "部員10名", "3 diacak bergantian 3 kali": "3名を3回ずつ抽選で交代", "Membimbing dan mengawasi klub, menandatangani surat izin kegiatan.": "部活動の指導と監督、活動許可書への署名。", "Memimpin klub, memutuskan kegiatan, dan memberi aba-aba saat tampil.": "部を率い、活動を決定し、本番では号令をかける。", "Membantu ketua dan menggantikan ketua saat berhalangan.": "部長を補佐し、不在時は代行する。", "Sekretaris 1 dan 2": "書記1・2", "Sekretaris 1: notulen rapat, arsip surat, daftar anggota": "書記1：議事録、文書管理、部員名簿", "Sekretaris 2: absensi latihan, pengumuman di grup chat, rekap kehadiran": "書記2：練習の出欠、グループチャットでの連絡、出席の集計", "Bendahara 1 dan 2": "会計1・2", "Mencatat kas, iuran, pemasukan, dan pengeluaran, lalu melapor ke pembina.": "現金、会費、収入、支出を記録し、顧問に報告。", "Media sosial, konten, foto dan video, serta dokumentasi saat latihan dan acara. Ketua dan wakil ketua seksi, 10 anggota.": "SNS、コンテンツ、写真・動画、練習と本番の記録。部門長・副部門長と部員10名。", "Kostum, happi, properti, perlengkapan, dan ruang latihan. Ketua dan wakil, 11 anggota.": "衣装、法被、小道具、備品、練習場所。部長・副部長と部員11名。", "Urutan pengganti jika berhalangan:": "不在時の代行順：", "ketua → wakil ketua → ketua seksi humas → sekretaris 1 → sekretaris 2 → bendahara → ketua sarana prasarana → wakil ketua seksi humas → wakil sarana prasarana → 3 anggota seksi humas (diacak) → 3 anggota sarana prasarana (diacak) → ditunjuk acak.": "部長 → 副部長 → 広報 部長 → 書記1 → 書記2 → 会計 → 施設 部長 → 広報 副部長 → 施設 副部長 → 広報の部員3名（抽選） → 施設の部員3名（抽選） → 無作為に指名", "Daftar anggota Kiseki Club": "Kiseki Club 部員一覧", "31 anggota, diurutkan abjad.": "部員31名、名前順。", "Dokumentasi": "記録担当", "Tidak ada data": "データがありません", "Nama tidak ditemukan": "見つかりません", "Peran dan kostum": "役割と衣装", "Dress code untuk setiap kelompok penampil.": "出演グループごとのドレスコード。", "Happi (16 orang)": "法被（16名）", "Happi di atas kaos hitam dalaman": "法被の下は黒いインナーTシャツ", "Bawahan hitam": "下は黒", "Cosplay (11 orang termasuk ketua)": "コスプレ（部長を含む11名）", "Baju dan celana cosplay": "コスプレの上着とズボン", "Wig opsional": "ウィッグは任意", "Aksesoris dijaga, terutama barang rental": "小物は大切に扱う、特にレンタル品", "Tidak boleh terbuka, panjang sampai lutut": "露出は不可、膝下まで", "Tari": "ダンス", "Semua penampil": "全出演者", "Latihan sesuai jadwal": "スケジュールどおりに練習", "Siap di posisi, lalu rentangkan tangan saat aba-aba ketua": "位置について、部長の号令で両腕を広げる", "Tidak mengikuti penampilan": "出演しない", "Dokumentasi latihan dan penampilan": "練習と本番の記録", "Memastikan semua persiapan terlaksana": "準備がすべて整っているか確認", "Pencatat centang": "チェック担当", "Anggia Noviana Putri (cewek)": "Anggia Noviana Putri（女性）", "Rifan Akbar Maulana (cowok)": "Rifan Akbar Maulana（男性）", "Mengecek atribut cosplay sebelum tampil": "出演前にコスプレの小物を確認", "Ruang ganti:": "更衣室：", "cewek di Lab IPAS pada 17 Desember, cowok masih dicari.": "女子は12月17日に Lab IPAS、男子は調整中。", "Setelah tarian:": "踊りの後：", "langsung ngadem di dekat MS, jangan pergi sendiri-sendiri.": "すぐに MS 付近で休む、単独行動しないこと。", "Extra Jepang · SMKN 10 Semarang": "Extra Jepang · SMKN 10 スマラン"};
+let LANG = 'ja';
+const orig = new WeakMap();
+function L(s){ return (LANG === 'ja' && JA[s]) ? JA[s] : s; }
+function applyStatic(){
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {acceptNode(n){
+    return n.parentElement && n.parentElement.closest('script,style') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }});
+  const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+  for (const n of nodes){
+    const key = n.nodeValue.trim(); if (!key) continue;
+    if (!orig.has(n)) { if (!JA[key] && !/· NIS /.test(key)) continue; orig.set(n, n.nodeValue); }
+    const base = orig.get(n); const k = base.trim();
+    const lead = base.match(/^\s*/)[0], tail = base.match(/\s*$/)[0];
+    let val = (LANG === 'ja' && JA[k]) ? lead + JA[k] + tail : base;
+    if (LANG === 'ja') val = val.replace(/· NIS /g, '· 学籍番号 ');
+    n.nodeValue = val;
+  }
+  document.documentElement.lang = LANG === 'ja' ? 'ja' : 'id';
+  const cari = document.getElementById('cari');
+  if (cari) cari.placeholder = LANG === 'ja' ? '部員の名前を検索...' : 'Cari nama anggota...';
+}
+function setLang(l){
+  LANG = l;
+  document.querySelectorAll('#lang button').forEach(b => b.classList.toggle('on', b.dataset.l === l));
+  applyStatic(); renderP(curF); renderM(curQ); refreshInfo(); tick();
+}
+document.querySelectorAll('#lang button').forEach(b => b.onclick = () => setLang(b.dataset.l));
+
 const FM = DATA.FM, P = DATA.P;
+let curSel = null, curF = 'all', curQ = '';
+const RL = {'Dokumentasi':'記録担当','Cosplay':'コスプレ','Ketua':'部長','Happi':'法被','Sensei':'先生','pencatat centang':'チェック担当','Happi Udinus':'法被（Udinus）','Happi Japan Foundation':'法被（Japan Foundation）','Cewek':'女性','Cowok':'男性'};
+function tRole(s){ let r=s; if(LANG!=='ja') return s; for (const k of ['Dokumentasi','pencatat centang','Happi','Cosplay','Ketua','Sensei']) r=r.split(k).join(RL[k]); return r; }
+function refreshInfo(){
+  const info=document.getElementById('info');
+  if(curSel===null){ info.innerHTML = '<b>'+L('Pilih lingkaran')+'</b><br>'+L('Klik salah satu lingkaran untuk melihat nama dan peran.'); return; }
+  const p = NAME[curSel];
+  info.innerHTML = `<b>${LANG==='ja'?'番号':'No.'} ${curSel} · ${p[1]}</b><br>${tRole(p[2])} · ${L(p[4])}`;
+}
 const TG = {C:'Cosplay',K:'Ketua',U:'Happi Udinus',H:'Happi Japan Foundation',S:'Sensei'};
 const CLS = {C:'c',K:'k',U:'u',H:'h',S:'s'};
 const NAME = {}; P.forEach(p => NAME[p[0]] = p);
@@ -266,11 +312,13 @@ const NAME = {}; P.forEach(p => NAME[p[0]] = p);
 /* Hitung mundur */
 const target = new Date('2026-12-17T08:00:00+07:00');
 const cnt = document.getElementById('count');
+const LBL = {hari:['Hari','日'],jam:['Jam','時間'],menit:['Menit','分'],detik:['Detik','秒']};
 function tick(){
   const d = target - new Date();
-  if (d <= 0) { cnt.innerHTML = '<div style="grid-column:1/-1"><b>Hari ini!</b><small>Penampilan Soran Bushi</small></div>'; return; }
+  if (d <= 0) { cnt.innerHTML = '<div style="grid-column:1/-1"><b>'+(LANG==='ja'?'本日！':'Hari ini!')+'</b><small>'+(LANG==='ja'?'ソーラン節 本番':'Penampilan Soran Bushi')+'</small></div>'; return; }
   const days = Math.floor(d/864e5), h = Math.floor(d%864e5/36e5), m = Math.floor(d%36e5/6e4), s = Math.floor(d%6e4/1e3);
-  cnt.innerHTML = [[days,'Hari'],[h,'Jam'],[m,'Menit'],[s,'Detik']].map(([v,l]) => `<div><b>${String(v).padStart(2,'0')}</b><small>${l}</small></div>`).join('');
+  const ix = LANG==='ja' ? 1 : 0;
+  cnt.innerHTML = [[days,LBL.hari],[h,LBL.jam],[m,LBL.menit],[s,LBL.detik]].map(([v,l]) => `<div><b>${String(v).padStart(2,'0')}</b><small>${l[ix]}</small></div>`).join('');
 }
 tick(); setInterval(tick, 1000);
 
@@ -281,21 +329,21 @@ FM.forEach(([n, px, py, t]) => {
   el.className = 'pl ' + CLS[t];
   el.style.left = ((450 + (px - 450) * 0.85) / 900 * 100) + '%';
   el.style.top = ((5.55 - (430 - py) * 0.011) / 7.5 * 100) + '%';
-  el.innerHTML = n + '<small>' + (t === 'U' ? 'UDINUS' : t === 'H' ? 'HAPPI' : t === 'C' ? 'COS' : t === 'K' ? 'KETUA' : 'SENSEI') + '</small>';
+  el.innerHTML = n + '<small>' + (t === 'U' ? 'UDINUS' : t === 'H' ? 'HAPPI' : t === 'C' ? 'COS' : t === 'K' ? (LANG==='ja'?'部長':'KETUA') : (LANG==='ja'?'先生':'SENSEI')) + '</small>';
   el.onclick = () => {
     document.querySelectorAll('.pl.on').forEach(x => x.classList.remove('on'));
     el.classList.add('on');
-    const p = NAME[n] || [n, '—', '—', '—', TG[t] || '—', t];
-    document.getElementById('info').innerHTML = `<b>No. ${n} · ${p[1]}</b><br>${p[2]} · ${p[4]}`;
+    curSel = n; refreshInfo();
   };
   pitch.appendChild(el);
 });
 
 /* Daftar penampil */
 function renderP(f){
+  curF = f;
   const rows = P.filter(p => f === 'all' || p[5] === f).map(p =>
-    `<tr><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3].startsWith('cewek') ? 'Cewek' : 'Cowok'}</td></tr>`).join('');
-  document.getElementById('tp').innerHTML = rows || '<tr><td colspan="4">Tidak ada data</td></tr>';
+    `<tr><td>${p[0]}</td><td>${L(p[1])}</td><td>${tRole(p[2])}</td><td>${p[3].startsWith('cewek') ? (LANG==='ja'?'女性':'Cewek') : (LANG==='ja'?'男性':'Cowok')}</td></tr>`).join('');
+  document.getElementById('tp').innerHTML = rows || `<tr><td colspan="4">${L('Tidak ada data')}</td></tr>`;
 }
 renderP('all');
 document.querySelectorAll('#fil .chip').forEach(b => b.onclick = () => {
@@ -305,20 +353,23 @@ document.querySelectorAll('#fil .chip').forEach(b => b.onclick = () => {
 });
 
 /* Daftar anggota (31, abjad) */
-const MEMBERS = ["Achmad Fahri Hakim","Adinda Nesha Aizhatrian","Alimah Qian Nirmala W.","Anggia Noviana Putri","Aprilia Nur Chasa Wulandari","Arshavin Bintang Wibowo","Auliya Nurul Mustofiya","Cewek kelas 12 (belum diisi)","Daffa Alifian A'lal Adha","Damar Adithya Pratama","Eka Maharani Putri H","Elifia Kintania Marsasi","Fikri Nashir Tsaqif","Galoh Zezsira","Gian Raisa Putra","Handika Listiyanto","Helsa Amara Rayta","Kiky Galang Wijaya Mukti","Lizal Achsannaufal Albar","Marischa Adistya Putri","Muhammad Iqbal C.","Muhammad Rizki Putra","Naufal Mahendra","Nazwa Azzahra","Neysa Najla Avisa","Pandu Satrio Hikmawan","Rifan Akbar Maulana","Shidqi Jabbar Alauddin","Silviana Intan Putri Widowan","Trias Mihida P.","Yosafat Gilbram Alkatri"].sort((a,b)=>a.localeCompare(b,'id'));
+const MEMBERS = ["Achmad Fahri Hakim","Adinda Nesha Aizhatrian","Alimah Qian Nirmala W.","Anggia Noviana Putri","Aprilia Nur Chasa Wulandari","Arshavin Bintang Wibowo","Auliya Nurul Mustofiya","Amelia Zahra Shakila","Daffa Alifian A'lal Adha","Damar Adithya Pratama","Eka Maharani Putri H","Elifia Kintania Marsasi","Fikri Nashir Tsaqif","Galoh Zezsira","Gian Raisa Putra","Handika Listiyanto","Helsa Amara Rayta","Kiky Galang Wijaya Mukti","Lizal Achsannaufal Albar","Marischa Adistya Putri","Muhammad Iqbal C.","Muhammad Rizki Putra","Naufal Mahendra","Nazwa Azzahra","Neysa Najla Avisa","Pandu Satrio Hikmawan","Rifan Akbar Maulana","Shidqi Jabbar Alauddin","Silviana Intan Putri Widowan","Trias Mihida P.","Yosafat Gilbram Alkatri"].sort((a,b)=>a.localeCompare(b,'id'));
 const NOPERF = ["Achmad Fahri Hakim","Daffa Alifian A'lal Adha","Shidqi Jabbar Alauddin","Yosafat Gilbram Alkatri"];
 function renderM(q){
+  curQ = q;
   const list = MEMBERS.filter(n => n.toLowerCase().includes(q.toLowerCase()));
   document.getElementById('mem').innerHTML = list.length ? list.map(n => {
     const ini = n.split(' ').filter(w => /^[A-Za-z]/.test(w)).slice(0,2).map(w => w[0]).join('').toUpperCase();
     const np = NOPERF.includes(n);
-    return `<div><span class="av">${ini}</span><span>${n}</span><span class="dot ${np ? 'no' : 'ok'}">${np ? 'Dokumentasi' : 'Penampil'}</span></div>`;
-  }).join('') : '<div class="empty">Nama tidak ditemukan</div>';
+    return `<div><span class="av">${ini}</span><span>${L(n)}</span><span class="dot ${np ? 'no' : 'ok'}">${np ? L('Dokumentasi') : L('Penampil')}</span></div>`;
+  }).join('') : `<div class="empty">${L('Nama tidak ditemukan')}</div>`;
 }
 renderM('');
 document.getElementById('cari').oninput = e => renderM(e.target.value);
 
+
 /* Reveal dan navigasi aktif */
+applyStatic();
 const obs = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) {
     e.target.classList.add('in');
