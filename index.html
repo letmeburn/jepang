@@ -3,280 +3,332 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soran Bushi · Extra Jepang</title>
+<title>Soran Bushi · Kiseki Club</title>
 <style>
-:root{--red:#B83227;--indigo:#1E2A4A;--cream:#F6F1E7;--gold:#C9A227;--sakura:#E0819F;--ai:#2E4A8C;--ink:#2B2B2B;--grey:#6B6B6B;--paper:#FFFDF8;--line:#E2D9C8}
+:root{--red:#B83227;--red2:#D9534A;--indigo:#1E2A4A;--indigo2:#2C3D6B;--cream:#F6F1E7;--paper:#FFFDF8;--gold:#C9A227;--ai:#2E4A8C;--orange:#E07B1F;--grey:#6B6B6B;--ink:#23262F;--line:#E4DBC9}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Segoe UI",Calibri,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
-a{color:var(--ai)}
-header{position:sticky;top:0;z-index:20;background:rgba(30,42,74,.95);backdrop-filter:blur(6px);color:#fff}
-header .wrap{display:flex;align-items:center;justify-content:space-between;padding:.8rem 1.2rem;max-width:1200px;margin:auto;gap:1rem;flex-wrap:wrap}
-.brand{font-weight:700;letter-spacing:.5px}
-.brand span{color:var(--gold)}
-nav a{color:#E5E7EB;text-decoration:none;margin-left:1rem;font-size:.95rem;padding:.2rem 0;border-bottom:2px solid transparent}
-nav a:hover,nav a.on{color:var(--gold);border-color:var(--gold)}
-.hero{background:linear-gradient(135deg,var(--indigo),#2c3d6b);color:#fff;padding:5rem 1.2rem;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--red);opacity:.9}
-.hero .in{max-width:1200px;margin:auto;position:relative;z-index:1}
-.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05}
-.hero .sub{color:var(--gold);font-size:1.25rem;margin:.6rem 0}
-.countdown{display:flex;gap:.8rem;margin-top:1.6rem;flex-wrap:wrap}
-.countdown div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:.8rem 1rem;min-width:88px;text-align:center}
-.countdown b{display:block;font-size:1.8rem;color:var(--gold)}
-.countdown small{font-size:.8rem;color:#d1d5db}
-section{max-width:1200px;margin:0 auto;padding:3.5rem 1.2rem}
-section h2{font-size:1.9rem;color:var(--indigo);display:flex;align-items:center;gap:.7rem;margin-bottom:1.2rem}
-section h2:before{content:"";width:6px;height:1.6rem;background:var(--red);border-radius:3px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:1.3rem;transition:transform .2s,box-shadow .2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 10px 22px rgba(30,42,74,.12)}
-.card h3{color:var(--red);margin-bottom:.5rem}
-.card ul,.card ol{padding-left:1.2rem}
-.card li{margin:.25rem 0}
-.tag{display:inline-block;font-size:.75rem;padding:.15rem .55rem;border-radius:999px;background:var(--indigo);color:#fff;margin-right:.3rem}
-.tag.r{background:var(--red)}.tag.g{background:var(--gold);color:var(--indigo)}
-.timeline{border-left:3px solid var(--red);padding-left:1.2rem;display:grid;gap:1rem}
-.timeline div{position:relative}
-.timeline div:before{content:"";position:absolute;left:-1.62rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--red)}
-.org{position:relative;display:grid;gap:.8rem;justify-items:center;padding:.5rem 0}
-.box{border-radius:10px;padding:.7rem 1rem;text-align:center;min-width:190px;transition:transform .2s}
-.box:hover{transform:scale(1.03)}
-.box small{display:block;color:inherit;opacity:.85}
-.box.gold{background:var(--gold);color:var(--indigo)}.box.red{background:var(--red);color:#fff}.box.blue{background:var(--ai);color:#fff}.box.dark{background:var(--indigo);color:#fff}.box.light{background:var(--paper);border:1px solid var(--line);color:var(--indigo)}
-.orgrow{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:flex-start}
-.branch{display:flex;flex-direction:column;align-items:center;gap:.5rem;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:.8rem}
-.branch .box{min-width:170px}
-.table{overflow-x:auto;background:var(--paper);border-radius:12px;border:1px solid var(--line)}
-table{width:100%;border-collapse:collapse;font-size:.95rem}
-th{background:var(--indigo);color:#fff;text-align:left;padding:.6rem .8rem;position:sticky;top:0}
-td{padding:.55rem .8rem;border-top:1px solid var(--line);vertical-align:top}
-tr:hover td{background:#faf5ea}
-.pill{font-size:.78rem;padding:.1rem .5rem;border-radius:999px;background:#fde8e5;color:var(--red)}
-.pill.ok{background:#e6f2e9;color:#2b6b3f}
-.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
-button,input{font:inherit}
-.btn{border:1px solid var(--indigo);background:transparent;color:var(--indigo);padding:.35rem .9rem;border-radius:999px;cursor:pointer;transition:.2s}
-.btn:hover,.btn.on{background:var(--indigo);color:#fff}
-input[type=search]{padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);min-width:240px}
-.pitch{position:relative;width:100%;max-width:820px;aspect-ratio:900/560;margin:auto;background:radial-gradient(ellipse at 50% 100%,#efe6d2,transparent 70%);border-radius:16px}
-.stagebar{position:absolute;left:50%;top:1%;transform:translateX(-50%);width:34%;background:var(--indigo);color:#fff;text-align:center;font-weight:700;border-radius:6px;padding:.25rem;font-size:clamp(.6rem,1.4vw,.9rem)}
-.pl{position:absolute;width:6.2%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;flex-direction:column;color:#fff;font-weight:700;cursor:pointer;font-size:clamp(.6rem,1.6vw,1rem);box-shadow:0 2px 6px rgba(0,0,0,.2);transition:transform .15s}
-.pl:hover{transform:translate(-50%,-50%) scale(1.15)}
-.pl.k{background:var(--gold);color:var(--indigo)}
-.pl.c{background:var(--sakura)}.pl.b{background:var(--ai)}
-.pl small{font-size:.5em;font-weight:600;opacity:.9}
-.penonton{position:absolute;bottom:-2%;left:0;right:0;text-align:center;color:var(--grey);font-weight:700;font-size:.9rem}
-.legend{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin:1rem 0;font-size:.9rem;color:var(--grey)}
-.legend span:before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:.35rem;vertical-align:-1px}
-.legend .h:before{background:var(--red)}.legend .u:before{background:#E07B1F}.legend .b:before{background:var(--ai)}.legend .k:before{background:var(--gold)}.legend .s:before{background:#6B6B6B}
-#info{max-width:820px;margin:1rem auto 0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:1rem;min-height:64px;text-align:center}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
-@media(max-width:760px){.two{grid-template-columns:1fr}nav{display:none}}
-.reveal{opacity:0;transform:translateY(18px);transition:.6s}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:"Segoe UI",system-ui,-apple-system,Calibri,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:16px}
+img{max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(30,42,74,.94);backdrop-filter:blur(8px);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:62px}
+.brand{font-weight:800;letter-spacing:.4px;white-space:nowrap}
+.brand em{font-style:normal;color:var(--gold)}
+nav{display:flex;gap:1.1rem;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{color:#D7DCE8;text-decoration:none;font-size:.9rem;white-space:nowrap;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a.on{color:#fff;border-color:var(--gold)}
+/* hero */
+.hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,var(--indigo) 0%,var(--indigo2) 100%);padding:4.5rem 0 4rem}
+.hero:before{content:"";position:absolute;right:-8%;top:-30%;width:min(60vw,520px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,var(--red2),var(--red) 60%,transparent 62%);opacity:.95}
+.hero:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 22px);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.kicker{display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,162,39,.5);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1;font-weight:900;letter-spacing:-.5px}
+.hero .sub{font-size:clamp(1.05rem,2.2vw,1.35rem);color:var(--gold);margin:.8rem 0 .4rem;font-weight:600}
+.hero .meta{color:#DDE3EE;font-size:.98rem}
+.count{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;margin-top:2rem;max-width:560px}
+.count div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:.9rem .4rem;text-align:center;backdrop-filter:blur(4px)}
+.count b{display:block;font-size:clamp(1.5rem,4vw,2.1rem);color:var(--gold);line-height:1.1}
+.count small{font-size:.75rem;color:#D0D7E6;text-transform:uppercase;letter-spacing:1px}
+/* sections */
+section{padding:3.4rem 0;border-bottom:1px solid var(--line)}
+section:nth-of-type(even){background:rgba(255,253,248,.55)}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.head h2{font-size:clamp(1.6rem,3.4vw,2.2rem);color:var(--indigo);font-weight:800;line-height:1.1}
+.head h2 span{display:block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:.3rem}
+.head p{color:var(--grey);max-width:520px;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1.25rem;box-shadow:0 1px 0 rgba(30,42,74,.04),0 8px 22px -14px rgba(30,42,74,.25);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -14px rgba(30,42,74,.35)}
+.card .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800;margin-bottom:.8rem;background:var(--red)}
+.card h3{font-size:1.1rem;color:var(--indigo);margin-bottom:.4rem}
+.card p,.card li{font-size:.95rem;color:#3b3f4a}
+.card ul{padding-left:1.1rem}
+.card li{margin:.2rem 0}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.3px;padding:.2rem .6rem;border-radius:999px;color:#fff;background:var(--indigo);margin:.15rem .2rem .15rem 0}
+.tag.r{background:var(--red)}.tag.o{background:var(--orange)}.tag.b{background:var(--ai)}.tag.g{background:var(--gold);color:var(--indigo)}.tag.gr{background:#6B6B6B}
+/* timeline */
+.steps{display:grid;gap:.8rem;counter-reset:s}
+.step{display:flex;gap:.9rem;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;align-items:flex-start}
+.step:before{counter-increment:s;content:counter(s);flex:0 0 34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:800}
+.step b{color:var(--indigo)}
+.step small{display:block;color:var(--grey);font-size:.9rem}
+/* table */
+.tbl{overflow-x:auto;border-radius:16px;border:1px solid var(--line);background:var(--paper)}
+table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:520px}
+th{background:var(--indigo);color:#fff;text-align:left;padding:.75rem .9rem;font-weight:700;font-size:.82rem;letter-spacing:.3px;position:sticky;top:0}
+td{padding:.65rem .9rem;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:#FBF7EE}
+tbody tr:hover{background:#F6EEDC}
+.kanji{color:var(--red);font-weight:700;white-space:nowrap}
+/* countdown ring style small */
+.note{background:var(--indigo);color:#fff;border-radius:16px;padding:1.1rem 1.3rem;margin-top:1.1rem;display:grid;gap:.4rem}
+.note b{color:var(--gold)}
+/* formation */
+.controls{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;align-items:center}
+.legend{display:flex;flex-wrap:wrap;gap:.6rem 1rem;font-size:.86rem;color:#3b3f4a}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+.legend i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.stage-wrap{overflow-x:auto;border-radius:22px;background:radial-gradient(ellipse at 50% 100%,#efe4cc,#f6f1e7 70%);border:1px dashed #d9ccb0;padding:1rem .5rem}
+.pitch{position:relative;width:100%;min-width:520px;max-width:820px;margin:auto;aspect-ratio:900/600}
+.stagebar{position:absolute;left:50%;top:0;transform:translateX(-50%);width:36%;background:linear-gradient(180deg,var(--indigo2),var(--indigo));color:#fff;text-align:center;font-weight:800;letter-spacing:2px;font-size:.8rem;border-radius:8px;padding:.4rem;box-shadow:0 6px 14px -6px rgba(30,42,74,.6)}
+.pl{position:absolute;width:6.4%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:clamp(.72rem,1.5vw,1rem);line-height:1;cursor:pointer;border:2px solid #fff;box-shadow:0 4px 10px -4px rgba(0,0,0,.35);transition:transform .18s,box-shadow .18s;user-select:none}
+.pl small{font-size:.5rem;letter-spacing:.4px;margin-top:2px;font-weight:700;opacity:.92}
+.pl:hover,.pl.on{transform:translate(-50%,-50%) scale(1.14);box-shadow:0 8px 18px -6px rgba(0,0,0,.5);z-index:3}
+.pl.c{background:var(--ai)}.pl.h{background:var(--red)}.pl.u{background:var(--orange)}.pl.k{background:var(--gold);color:var(--indigo)}.pl.s{background:var(--grey)}
+.penonton{position:absolute;bottom:0;left:0;right:0;text-align:center;font-weight:800;letter-spacing:2px;color:var(--grey);font-size:.78rem}
+#info{margin-top:1rem;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:14px;padding:1rem 1.2rem;min-height:72px;font-size:.98rem}
+#info b{color:var(--indigo);font-size:1.05rem}
+/* members */
+.search{flex:1;min-width:200px;display:flex;align-items:center;gap:.5rem;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem}
+.search input{border:0;outline:0;background:transparent;width:100%;font:inherit;color:var(--ink)}
+.chip{border:1px solid var(--indigo);background:transparent;color:var(--indigo);padding:.45rem .95rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.88rem;font-weight:600;transition:.2s}
+.chip:hover,.chip.on{background:var(--indigo);color:#fff}
+.mem{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:.7rem}
+.mem div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;display:flex;align-items:center;gap:.7rem;font-size:.92rem}
+.mem .av{flex:0 0 34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--indigo),var(--indigo2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.8rem}
+.mem .dot{margin-left:auto;font-size:.7rem;color:#fff;background:var(--grey);border-radius:999px;padding:.1rem .5rem;white-space:nowrap}
+.mem .dot.ok{background:#2b6b3f}
+.mem .dot.no{background:var(--red)}
+.empty{grid-column:1/-1;text-align:center;color:var(--grey);padding:1.5rem}
+/* org */
+.org{display:grid;gap:.9rem;justify-items:center}
+.org-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.9rem;width:100%}
+.box{border-radius:14px;padding:.85rem 1rem;text-align:center;color:#fff;background:var(--indigo);box-shadow:0 8px 20px -12px rgba(30,42,74,.6)}
+.box b{display:block;font-size:.98rem}
+.box small{display:block;opacity:.9;font-size:.8rem}
+.box.pb{background:linear-gradient(135deg,var(--gold),#b48d1d);color:var(--indigo)}
+.box.ketua{background:linear-gradient(135deg,var(--red2),var(--red))}
+.box.wakil{background:linear-gradient(135deg,var(--ai),var(--indigo2))}
+.box.lt{background:var(--paper);color:var(--indigo);border:1px solid var(--line);box-shadow:none}
+.branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1rem;width:100%;margin-top:.4rem}
+.branch{background:var(--paper);border:1px dashed #d6c8a8;border-radius:16px;padding:1rem;display:grid;gap:.6rem}
+.branch h4{color:var(--red);font-size:.9rem;letter-spacing:1px;text-transform:uppercase}
+.branch .box{background:#fff;color:var(--indigo);border:1px solid var(--line);box-shadow:none}
+.branch .box b{color:var(--indigo)}
+/* footer */
+footer{padding:2.2rem 0;text-align:center;color:var(--grey);font-size:.9rem}
+footer b{color:var(--indigo)}
+#top{position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;border:0;cursor:pointer;font-size:1.2rem;box-shadow:0 8px 18px -6px rgba(0,0,0,.4);opacity:0;transform:translateY(12px);transition:.3s;z-index:40}
+#top.show{opacity:1;transform:none}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
 .reveal.in{opacity:1;transform:none}
-footer{text-align:center;color:var(--grey);padding:2rem 1rem;font-size:.9rem}
-#top{position:fixed;right:1rem;bottom:1rem;background:var(--red);color:#fff;border:none;border-radius:50%;width:44px;height:44px;cursor:pointer;opacity:0;transition:.3s;font-size:1.2rem}
-#top.show{opacity:1}
-.ruang{background:var(--indigo);color:#fff;border-radius:12px;padding:1.2rem 1.4rem;margin-top:1.2rem}
-
-body{background:var(--cream) radial-gradient(circle at 1px 1px,rgba(30,42,74,.06) 1px,transparent 1.5px) 0 0/22px 22px}
-header{box-shadow:0 2px 12px rgba(0,0,0,.15)}
-.hero{padding:6rem 1.2rem 5rem;border-bottom:6px solid var(--red)}
-.hero h1{text-shadow:0 4px 18px rgba(0,0,0,.25)}
-.hero .sub{font-weight:600}
-.countdown div{backdrop-filter:blur(4px)}
-section{padding:4rem 1.2rem}
-section h2{font-size:2rem;letter-spacing:.3px}
-.card{background:linear-gradient(180deg,#fffdf8,#fbf6ea);box-shadow:0 2px 6px rgba(30,42,74,.06)}
-.card h3{font-size:1.1rem;letter-spacing:.2px}
-.table{box-shadow:0 4px 14px rgba(30,42,74,.07)}
-tbody tr:nth-child(even) td,table tr:nth-child(even) td{background:#fcf8f0}
-th:first-child{border-top-left-radius:12px}th:last-child{border-top-right-radius:12px}
-.box{box-shadow:0 3px 10px rgba(30,42,74,.12);font-weight:600}
-.box small{font-weight:400;font-size:.85rem}
-.pitch{background:linear-gradient(180deg,#efe6d2 0%,#f6f1e7 70%);border:1px dashed var(--line);padding:1rem;box-shadow:inset 0 0 40px rgba(201,162,39,.12)}
-.pl{border:2px solid #fff}
-.pl.k.b,.pl.k.c{background:var(--gold);color:var(--indigo)}
-.pl.s{background:#6B6B6B}
-.pl.h{background:var(--red)}
-.pl.u{background:#E07B1F}
-.pl.k{border-color:#fff3c4}
-#info{font-size:1.05rem;border-left:5px solid var(--red)}
-.btn{background:#fff}
-.ruang{box-shadow:0 6px 18px rgba(30,42,74,.25)}
-@media(max-width:760px){.hero:after{width:260px;height:260px;right:-90px}.pitch{aspect-ratio:auto;min-height:340px}.pl{width:9%}section h2{font-size:1.5rem}}
+/* responsive */
+@media (max-width:820px){
+  header .wrap{height:auto;padding:.7rem 1.1rem;flex-direction:column;align-items:flex-start;gap:.5rem}
+  nav{width:100%}
+  .count{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:480px){
+  .hero{padding:3rem 0 3rem}
+  section{padding:2.4rem 0}
+  .card{padding:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+
 <header><div class="wrap">
-  <div class="brand">Soran Bushi <span>· Extra Jepang</span></div>
-  <nav>
-    <a href="#acara">Acara</a><a href="#latihan">Latihan</a><a href="#formasi">Formasi</a><a href="#pengurus">Pengurus</a><a href="#penampil">Penampil</a><a href="#kostum">Kostum</a>
+  <div class="brand">Soran Bushi <em>· Kiseki Club</em></div>
+  <nav id="nav">
+    <a href="#jadwal">Hitung mundur</a><a href="#acara">Acara</a><a href="#latihan">Latihan</a><a href="#formasi">Formasi</a><a href="#penampil">Penampil</a><a href="#pengurus">Struktur</a><a href="#anggota">Anggota</a><a href="#kostum">Kostum</a>
   </nav>
 </div></header>
 
-<div class="hero"><div class="in">
+<div class="hero" id="jadwal"><div class="wrap">
+  <span class="kicker">Puncak Classmeet FESTHARA</span>
   <h1>Soran Bushi</h1>
-  <div class="sub">Penampilan Extra Jepang · Puncak Classmeet FESTHARA</div>
-  <div>17 Desember 2026 · SMKN 10 Semarang · Sudah dikoordinasikan dengan OSIS</div>
-  <div class="countdown" id="cd"></div>
+  <div class="sub">Penampilan Extra Jepang</div>
+  <div class="meta">17 Desember 2026 · SMKN 10 Semarang · Sudah dikoordinasikan dengan OSIS</div>
+  <div class="count" id="count"></div>
 </div></div>
 
-<section id="acara" class="reveal">
-  <h2>Urutan acara</h2>
-  <div class="two">
-    <div class="card"><h3>Susunan penampilan</h3>
-      <div class="timeline">
-        <div><b>1. Pembuka</b><br>Tarian Soran Bushi <span class="tag r">direkam kamera humas</span></div>
-        <div><b>2. Sambutan ketua</b><br>Promosi dan pendapat tentang Extra Jepang</div>
-        <div><b>3. Pengumuman rekrutmen gelombang kedua</b><br>Pendaftaran awal sampai pertengahan Januari, seleksi dan pengangkatan resmi akhir Januari</div>
-        <div><b>4. Ngadem di dekat MS</b><br>Jangan berpencar</div>
-        <div><b>5. Sesi foto di ruang broadcasting</b><br>Pembentukan pengurus klub, foto resmi</div>
-      </div>
-    </div>
-    <div class="card"><h3>Sebelum tampil</h3>
-      <ul><li>Semua siap 30 sampai 10 menit sebelum acara</li><li>Semua sudah di posisi sesuai susunan</li><li>Tim dokumentasi sudah siap</li><li>Ketua beri aba-aba dan dimulai</li></ul>
-      <h3 style="margin-top:1rem">Urutan awal tarian</h3>
-      <ol><li>Semua sudah di posisi sesuai susunan</li><li>Lanjut rentangkan tangan</li><li>Ketua beri aba-aba "Kamaete" (bersiap), semua tetap diam</li><li>Gerakan awal: <i>[isi sesuai video dan arahan Sensei Olif]</i></li><li>Lagu: <a href="https://youtu.be/zhDZQeCAr8w" target="_blank">youtu.be/zhDZQeCAr8w</a></li></ol>
-    </div>
+<section id="acara"><div class="wrap">
+  <div class="head"><h2><span>Rundown</span>Urutan acara</h2><p>Dibuka dengan tarian, lalu sambutan, pengumuman rekrutmen, dan sesi foto.</p></div>
+  <div class="steps">
+    <div class="step"><div><b>Pembuka: tarian Soran Bushi</b><small>Direkam kamera humas</small></div></div>
+    <div class="step"><div><b>Sambutan ketua</b><small>Promosi dan pendapat tentang Extra Jepang</small></div></div>
+    <div class="step"><div><b>Pengumuman rekrutmen gelombang kedua</b><small>Pendaftaran awal sampai pertengahan Januari, seleksi dan pengangkatan resmi akhir Januari</small></div></div>
+    <div class="step"><div><b>Ngadem di dekat MS</b><small>Jangan berpencar</small></div></div>
+    <div class="step"><div><b>Sesi foto di ruang broadcasting</b><small>Pembentukan pengurus klub, foto resmi</small></div></div>
   </div>
-</section>
+  <div class="grid" style="margin-top:1.2rem">
+    <div class="card"><div class="ico">1</div><h3>Sebelum tampil</h3><ul><li>Semua siap 30 sampai 10 menit sebelum acara</li><li>Semua sudah di posisi sesuai susunan</li><li>Tim dokumentasi sudah siap</li><li>Ketua beri aba-aba dan dimulai</li></ul></div>
+    <div class="card"><div class="ico">2</div><h3>Urutan awal tarian</h3><ol style="padding-left:1.1rem"><li>Semua sudah di posisi sesuai susunan</li><li>Lanjut rentangkan tangan</li><li>Ketua beri aba-aba "Kamaete" (bersiap), semua tetap diam</li><li>Gerakan awal: <i>[isi sesuai video dan arahan Sensei Olif]</i></li><li>Lagu: <a href="https://youtu.be/zhDZQeCAr8w" target="_blank" rel="noopener">youtu.be/zhDZQeCAr8w</a></li></ol></div>
+    <div class="card"><div class="ico">3</div><h3>Setelah tarian</h3><ul><li>Langsung ngadem di dekat MS</li><li>Jangan pergi atau berpencar sendiri-sendiri</li></ul></div>
+  </div>
+</div></section>
 
-<section id="latihan" class="reveal">
-  <h2>Jadwal latihan</h2>
-  <div class="table"><table>
-    <tr><th>Tanggal</th><th>Waktu</th><th>Keterangan</th></tr>
-    <tr><td>1 Desember</td><td>Sepulang sekolah</td><td>Setelah ujian, istirahat 10 sampai 20 menit, latihan sampai sekitar jam 13.00 sampai 14.00</td></tr>
-    <tr><td>2 sampai 4 Desember</td><td>Sepulang sekolah</td><td>Latihan lanjut, sudah didiskusikan dengan OSIS</td></tr>
-    <tr><td>9 sampai 11 Desember</td><td>Belum pasti</td><td>Menunggu konfirmasi</td></tr>
-    <tr><td>14 sampai 16 Desember</td><td>Sepulang sekolah atau saat classmeet</td><td>Ruangan latihan masih dicari, koordinasi dengan yayang</td></tr>
-    <tr><td><b>17 Desember</b></td><td>Puncak classmeet</td><td>Penampilan Soran Bushi</td></tr>
+<section id="latihan"><div class="wrap">
+  <div class="head"><h2><span>Jadwal</span>Jadwal latihan</h2><p>Jadwal 1 sampai 4 Desember sudah didiskusikan dengan OSIS.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Tanggal</th><th>Waktu</th><th>Keterangan</th></tr></thead>
+    <tbody>
+      <tr><td><b>1 Desember</b></td><td>Sepulang sekolah</td><td>Setelah ujian, istirahat 10 sampai 20 menit, latihan sampai sekitar jam 13.00 sampai 14.00</td></tr>
+      <tr><td><b>2 sampai 4 Desember</b></td><td>Sepulang sekolah</td><td>Latihan lanjut, sudah didiskusikan dengan OSIS</td></tr>
+      <tr><td><b>9 sampai 11 Desember</b></td><td>Belum pasti</td><td>Menunggu konfirmasi</td></tr>
+      <tr><td><b>14 sampai 16 Desember</b></td><td>Sepulang sekolah atau saat classmeet</td><td>Ruangan latihan masih dicari, koordinasi dengan yayang</td></tr>
+      <tr><td><b>17 Desember</b></td><td>Puncak classmeet</td><td><span class="tag r">Penampilan</span> Soran Bushi</td></tr>
+    </tbody>
   </table></div>
-</section>
+</div></section>
 
-<section id="formasi" class="reveal">
-  <h2>Formasi utama: panah ke bawah</h2>
-  <p style="color:var(--grey);margin-bottom:1rem">Klik lingkaran untuk melihat nama dan peran. Ketua di ujung depan, penonton di tiga sisi.</p>
-  <div class="pitch" id="pitch"><div class="stagebar">PANGGUNG</div><div class="penonton">PENONTON</div></div>
-  <div class="legend"><span class="u">Happi Udinus</span><span class="h">Happi Japan Foundation</span><span class="b">Cosplay</span><span class="k">Ketua</span><span class="s">Sensei</span></div>
-  <div id="info">Pilih salah satu lingkaran</div>
-</section>
+<section id="formasi"><div class="wrap">
+  <div class="head"><h2><span>Formasi</span>Formasi utama: panah ke bawah</h2><p>Ketuk lingkaran untuk melihat nama dan peran. Penonton ada di tiga sisi.</p></div>
+  <div class="controls legend">
+    <span><i style="background:var(--ai)"></i>Cosplay</span>
+    <span><i style="background:var(--orange)"></i>Happi Udinus</span>
+    <span><i style="background:var(--red)"></i>Happi Japan Foundation</span>
+    <span><i style="background:var(--gold)"></i>Ketua</span>
+    <span><i style="background:var(--grey)"></i>Sensei</span>
+  </div>
+  <div class="stage-wrap"><div class="pitch" id="pitch"><div class="stagebar">PANGGUNG</div><div class="penonton">PENONTON</div></div></div>
+  <div id="info"><b>Pilih lingkaran</b><br>Klik salah satu lingkaran untuk melihat nama dan peran.</div>
+</div></section>
 
-<section id="pengurus" class="reveal">
-  <h2>Struktur pengurus</h2>
+<section id="penampil"><div class="wrap">
+  <div class="head"><h2><span>Penampil</span>Daftar penampil</h2><p>27 penampil dan 2 sensei.</p></div>
+  <div class="controls" id="fil">
+    <button class="chip on" data-f="all">Semua</button>
+    <button class="chip" data-f="C">Cosplay</button>
+    <button class="chip" data-f="U">Happi Udinus</button>
+    <button class="chip" data-f="H">Happi Japan Foundation</button>
+    <button class="chip" data-f="S">Sensei</button>
+  </div>
+  <div class="tbl"><table><thead><tr><th>No</th><th>Nama</th><th>Peran</th><th>Kelamin</th></tr></thead><tbody id="tp"></tbody></table></div>
+</div></section>
+
+<section id="pengurus"><div class="wrap">
+  <div class="head"><h2><span>Struktur</span>Struktur pengurus</h2><p>Pembina, ketua, dan tiga bagian dengan tugasnya masing-masing.</p></div>
   <div class="org">
-    <div class="box gold">Pembina<small>顧問 · Komon · Nur Kholifah, S.S.</small></div>
-    <div class="box red">Ketua<small>部長 · Buchō</small></div>
-    <div class="orgrow">
-      <div class="box dark">Sekretaris 1<small>書記 · Shoki</small></div>
-      <div class="box blue">Wakil ketua<small>副部長 · Fuku-buchō</small></div>
-      <div class="box dark">Bendahara 1<small>会計 · Kaikei</small></div>
+    <div class="box pb" style="max-width:340px;width:100%"><b>Pembina</b><small>顧問 · Komon · Nur Kholifah, S.S.</small></div>
+    <div class="box ketua" style="max-width:340px;width:100%"><b>Ketua</b><small>部長 · Buchō</small></div>
+    <div class="org-row" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));max-width:720px">
+      <div class="box lt"><b>Sekretaris 1</b><small>書記 · Shoki</small></div>
+      <div class="box wakil"><b>Wakil ketua</b><small>副部長 · Fuku-buchō</small></div>
+      <div class="box lt"><b>Bendahara 1</b><small>会計 · Kaikei</small></div>
     </div>
-    <div class="orgrow">
-      <div class="box dark">Sekretaris 2<small>書記 · Shoki</small></div>
-      <div class="box dark">Bendahara 2<small>会計 · Kaikei</small></div>
+    <div class="org-row" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));max-width:520px">
+      <div class="box lt"><b>Sekretaris 2</b><small>書記 · Shoki</small></div>
+      <div class="box lt"><b>Bendahara 2</b><small>会計 · Kaikei</small></div>
     </div>
-    <div class="orgrow" style="margin-top:.6rem">
-      <div class="branch"><div class="box light"><b>Ketua sarana prasarana</b><small>施設 · Shisetsu</small></div><div class="box light">Wakil sarana prasarana<small>施設 · Shisetsu</small></div><div class="box light">Anggota (11 orang)</div></div>
-      <div class="branch"><div class="box light"><b>Ketua seksi humas</b><small>広報 · Kōhō</small></div><div class="box light">Wakil ketua seksi humas<small>広報 · Kōhō</small></div><div class="box light">Anggota (10 orang)</div></div>
+    <div class="branches">
+      <div class="branch"><h4>Sarana prasarana</h4><div class="box"><b>Ketua sarana prasarana</b><small>施設 · Shisetsu</small></div><div class="box"><b>Wakil sarana prasarana</b><small>施設 · Shisetsu</small></div><div class="box"><b>Anggota 11 orang</b><small>3 diacak bergantian 3 kali</small></div></div>
+      <div class="branch"><h4>Seksi humas</h4><div class="box"><b>Ketua seksi humas</b><small>広報 · Kōhō</small></div><div class="box"><b>Wakil ketua seksi humas</b><small>広報 · Kōhō</small></div><div class="box"><b>Anggota 10 orang</b><small>3 diacak bergantian 3 kali</small></div></div>
     </div>
   </div>
-  <div class="table" style="margin-top:1.5rem"><table>
-    <tr><th>Jabatan</th><th>Kanji · Romaji</th><th>Jumlah</th><th>Tugas</th></tr>
-    <tr><td>Pembina</td><td>顧問 · Komon</td><td>1</td><td>Membimbing dan mengawasi klub, menandatangani surat izin kegiatan</td></tr>
-    <tr><td>Ketua</td><td>部長 · Buchō</td><td>1</td><td>Memimpin klub, memutuskan kegiatan, memberi aba-aba saat tampil</td></tr>
-    <tr><td>Wakil ketua</td><td>副部長 · Fuku-buchō</td><td>1</td><td>Membantu ketua, menggantikan ketua saat berhalangan</td></tr>
-    <tr><td>Sekretaris 1</td><td>書記 · Shoki</td><td>1</td><td>Notulen rapat, arsip surat, daftar anggota</td></tr>
-    <tr><td>Sekretaris 2</td><td>書記 · Shoki</td><td>1</td><td>Absensi latihan, pengumuman di grup chat, rekap kehadiran</td></tr>
-    <tr><td>Bendahara</td><td>会計 · Kaikei</td><td>2</td><td>Mencatat kas, iuran, pemasukan, dan pengeluaran, lalu melapor ke pembina</td></tr>
-    <tr><td>Seksi humas</td><td>広報 · Kōhō</td><td>12</td><td>Media sosial, konten, dan dokumentasi; 3 anggota diacak bergantian 3 kali</td></tr>
-    <tr><td>Sarana prasarana</td><td>施設 · Shisetsu</td><td>13</td><td>Kostum, properti, perlengkapan, dan ruang latihan; 3 anggota diacak bergantian 3 kali</td></tr>
-  </table></div>
-  <h3 style="margin:1.5rem 0 .6rem;color:var(--indigo)">Urutan pengganti jika berhalangan</h3>
-  <div class="grid" id="pengganti"></div>
-</section>
-
-<section id="penampil" class="reveal">
-  <h2>Daftar penampil</h2>
-  <div class="filters" id="fil">
-    <button class="btn on" data-f="all">Semua</button><button class="btn" data-f="cewek">Cewek</button><button class="btn" data-f="cowok">Cowok</button><button class="btn" data-f="COS">Cosplay</button><button class="btn" data-f="HAPPI">Happi</button>
+  <div class="grid" style="margin-top:1.6rem">
+    <div class="card"><div class="ico">顧</div><h3>Pembina</h3><p>Membimbing dan mengawasi klub, menandatangani surat izin kegiatan.</p></div>
+    <div class="card"><div class="ico">部</div><h3>Ketua</h3><p>Memimpin klub, memutuskan kegiatan, dan memberi aba-aba saat tampil.</p></div>
+    <div class="card"><div class="ico">副</div><h3>Wakil ketua</h3><p>Membantu ketua dan menggantikan ketua saat berhalangan.</p></div>
+    <div class="card"><div class="ico">書</div><h3>Sekretaris 1 dan 2</h3><ul><li>Sekretaris 1: notulen rapat, arsip surat, daftar anggota</li><li>Sekretaris 2: absensi latihan, pengumuman di grup chat, rekap kehadiran</li></ul></div>
+    <div class="card"><div class="ico">会</div><h3>Bendahara 1 dan 2</h3><p>Mencatat kas, iuran, pemasukan, dan pengeluaran, lalu melapor ke pembina.</p></div>
+    <div class="card"><div class="ico">広</div><h3>Seksi humas</h3><p>Media sosial, konten, foto dan video, serta dokumentasi saat latihan dan acara. Ketua dan wakil ketua seksi, 10 anggota.</p></div>
+    <div class="card"><div class="ico">施</div><h3>Sarana prasarana</h3><p>Kostum, happi, properti, perlengkapan, dan ruang latihan. Ketua dan wakil, 11 anggota.</p></div>
   </div>
-  <div class="table"><table id="tp"><tr><th>No</th><th>Nama</th><th>Peran</th><th>Kelamin</th></tr></table></div>
-</section>
+  <div class="note"><div><b>Urutan pengganti jika berhalangan:</b> ketua → wakil ketua → ketua seksi humas → sekretaris 1 → sekretaris 2 → bendahara → ketua sarana prasarana → wakil ketua seksi humas → wakil sarana prasarana → 3 anggota seksi humas (diacak) → 3 anggota sarana prasarana (diacak) → ditunjuk acak.</div></div>
+</div></section>
 
-<section id="absen" class="reveal">
-  <h2>Absensi anggota Kiseki Club (31 orang)</h2>
-  <div class="filters"><input type="search" id="cari" placeholder="Cari nama..."></div>
-  <div class="table"><table id="ta"><tr><th>No</th><th>Nama</th><th>Keterangan</th><th>Hadir</th></tr></table></div>
-</section>
+<section id="anggota"><div class="wrap">
+  <div class="head"><h2><span>Anggota</span>Daftar anggota Kiseki Club</h2><p>31 anggota, diurutkan abjad.</p></div>
+  <div class="controls">
+    <label class="search"><span>🔎</span><input type="search" id="cari" placeholder="Cari nama anggota..."></label>
+  </div>
+  <div class="mem" id="mem"></div>
+</div></section>
 
-<section id="kostum" class="reveal">
-  <h2>Peran, kostum, dan ruang ganti</h2>
+<section id="kostum"><div class="wrap">
+  <div class="head"><h2><span>Kostum</span>Peran dan kostum</h2><p>Dress code untuk setiap kelompok penampil.</p></div>
   <div class="grid">
-    <div class="card"><h3>Tari</h3><ul><li>Semua penampil</li><li>Latihan sesuai jadwal</li><li>Siap di posisi, lalu rentangkan tangan saat aba-aba ketua</li></ul></div>
-    <div class="card"><h3>Dokumentasi</h3><ul><li>Tidak mengikuti penampilan</li><li>Dokumentasi latihan dan penampilan</li><li>Memastikan semua persiapan terlaksana</li></ul></div>
-    <div class="card"><h3>Pencatat centang</h3><ul><li>Anggia Noviana P. (cewek)</li><li>Rifan Akbar Maulana (cowok)</li><li>Mengecek atribut cosplay sebelum tampil</li></ul></div>
-    <div class="card"><h3>Tanpa happi (6 orang)</h3><ul><li>Kaos polos hitam</li><li>Headband hitam, disiapkan Sensei Olif</li></ul></div>
-    <div class="card"><h3>Pakai happi (10 orang)</h3><ul><li>Happi di atas kaos hitam dalaman</li><li>Bawahan hitam</li></ul></div>
-    <div class="card"><h3>Cosplay (11 orang)</h3><ul><li>Baju dan celana cosplay</li><li>Wig opsional</li><li>Aksesoris dijaga, terutama barang rental</li><li>Tidak boleh terbuka, panjang sampai lutut</li></ul></div>
+    <div class="card"><div class="ico">🎌</div><h3>Happi (16 orang)</h3><ul><li>Happi di atas kaos hitam dalaman</li><li>Bawahan hitam</li></ul><span class="tag o">Udinus</span> <span class="tag r">Japan Foundation</span></div>
+    <div class="card"><div class="ico">✦</div><h3>Cosplay (11 orang termasuk ketua)</h3><ul><li>Baju dan celana cosplay</li><li>Wig opsional</li><li>Aksesoris dijaga, terutama barang rental</li><li>Tidak boleh terbuka, panjang sampai lutut</li></ul></div>
+    <div class="card"><div class="ico">✓</div><h3>Tari</h3><ul><li>Semua penampil</li><li>Latihan sesuai jadwal</li><li>Siap di posisi, lalu rentangkan tangan saat aba-aba ketua</li></ul></div>
+    <div class="card"><div class="ico">📷</div><h3>Dokumentasi</h3><ul><li>Tidak mengikuti penampilan</li><li>Dokumentasi latihan dan penampilan</li><li>Memastikan semua persiapan terlaksana</li></ul></div>
+    <div class="card"><div class="ico">☑</div><h3>Pencatat centang</h3><ul><li>Anggia Noviana Putri (cewek)</li><li>Rifan Akbar Maulana (cowok)</li><li>Mengecek atribut cosplay sebelum tampil</li></ul></div>
   </div>
-  <div class="ruang"><b>Ruang ganti:</b> cewek di Lab IPAS pada 17 Desember, cowok masih dicari<br><b>Setelah tarian:</b> langsung ngadem di dekat MS, jangan pergi sendiri-sendiri</div>
-</section>
+  <div class="note"><div><b>Ruang ganti:</b> cewek di Lab IPAS pada 17 Desember, cowok masih dicari.</div><div><b>Setelah tarian:</b> langsung ngadem di dekat MS, jangan pergi sendiri-sendiri.</div></div>
+</div></section>
 
-<footer>Extra Jepang · SMKN 10 Semarang</footer>
-<button id="top" title="Ke atas">↑</button>
+<footer><div class="wrap"><b>Soran Bushi · Kiseki Club</b><br>Extra Jepang · SMKN 10 Semarang</div></footer>
+<button id="top" aria-label="Ke atas">↑</button>
 
 <script>
-// Hitung mundur ke 17 Desember 2026
-const target=new Date('2026-12-17T08:00:00+07:00');
-function tick(){const d=target-new Date();if(d<=0){document.getElementById('cd').innerHTML='<div><b>Hari ini!</b></div>';return}
- const days=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
- document.getElementById('cd').innerHTML=[[days,'hari'],[h,'jam'],[m,'menit']].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('');}
-tick();setInterval(tick,60000);
+const DATA = {"FM": [[1, 290, 430, "U", "c"], [2, 370, 430, "C", "c"], [3, 450, 430, "K", "b"], [4, 530, 430, "C", "b"], [5, 610, 430, "U", "b"], [6, 290, 350, "U", "b"], [7, 370, 350, "C", "c"], [8, 450, 350, "C", "c"], [9, 530, 350, "C", "b"], [10, 610, 350, "U", "c"], [11, 210, 270, "H", "c"], [12, 290, 270, "H", "c"], [13, 370, 270, "C", "c"], [14, 450, 270, "C", "c"], [15, 530, 270, "C", "c"], [16, 610, 270, "H", "c"], [17, 690, 270, "H", "c"], [18, 170, 190, "H", "b"], [19, 250, 190, "H", "b"], [20, 330, 190, "H", "b"], [21, 410, 190, "C", "c"], [22, 490, 190, "C", "c"], [23, 570, 190, "H", "b"], [24, 650, 190, "H", "b"], [25, 730, 190, "H", "b"], [26, 410, 110, "U", "b"], [27, 490, 110, "U", "b"], ["S1", 410, 494, "S", "c"], ["S2", 490, 494, "S", "c"]], "P": [[1, "Galoh Zezsira", "Happi", "cewek", "Happi Udinus", "U"], [2, "Elifia Kintania Marsasi", "Cosplay (Kobeni)", "cewek", "Cosplay", "C"], [3, "Arshavin Bintang Wibowo", "Ketua (Natsuki Subaru)", "cowok", "Ketua", "K"], [4, "Kiky Galang Wijaya Mukti", "Cosplay (Yuta)", "cowok", "Cosplay", "C"], [5, "Gian Raisa Putra", "Happi", "cowok", "Happi Udinus", "U"], [6, "Muhammad Iqbal C.", "Happi", "cowok", "Happi Udinus", "U"], [7, "Helsa Amara Rayta", "Cosplay (Rikka)", "cewek", "Cosplay", "C"], [8, "Marischa Adistya Putri", "Cosplay (Asa Mitaka)", "cewek", "Cosplay", "C"], [9, "Damar Adithya Pratama", "Cosplay (Oyakopon)", "cowok", "Cosplay", "C"], [10, "Cewek kelas 12 (nama belum diisi)", "Happi", "cewek", "Happi Udinus", "U"], [11, "Adinda Nesha Aizhatrian", "Happi", "cewek", "Happi Japan Foundation", "H"], [12, "Eka Maharani Putri H", "Happi", "cewek", "Happi Japan Foundation", "H"], [13, "Anggia Noviana Putri", "Cosplay (Ada Wong), pencatat centang", "cewek", "Cosplay", "C"], [14, "Aprilia Nur Chasa Wulandari", "Cosplay (Touko)", "cewek", "Cosplay", "C"], [15, "Auliya Nurul Mustofiya", "Cosplay (Kaoruko)", "cewek", "Cosplay", "C"], [16, "Nazwa Azzahra", "Happi", "cewek", "Happi Japan Foundation", "H"], [17, "Alimah Qian Nirmala W.", "Happi", "cewek", "Happi Japan Foundation", "H"], [18, "Trias Mihida P.", "Happi", "cowok", "Happi Japan Foundation", "H"], [19, "Pandu Satrio Hikmawan", "Happi", "cowok", "Happi Japan Foundation", "H"], [20, "Fikri Nashir Tsaqif", "Happi", "cowok", "Happi Japan Foundation", "H"], [21, "Silviana Intan Putri Widowan", "Cosplay (Bocchi)", "cewek", "Cosplay", "C"], [22, "Neysa Najla Avisa", "Cosplay (Miya)", "cewek", "Cosplay", "C"], [23, "Lizal Achsannaufal Albar", "Happi", "cowok", "Happi Japan Foundation", "H"], [24, "Rifan Akbar Maulana", "Happi, pencatat centang", "cowok", "Happi Japan Foundation", "H"], [25, "Muhammad Rizki Putra", "Happi", "cowok", "Happi Japan Foundation", "H"], [26, "Handika Listiyanto", "Happi", "cowok", "Happi Udinus", "U"], [27, "Naufal Mahendra", "Happi", "cowok", "Happi Udinus", "U"], ["S1", "Nanako (Sensei)", "Sensei", "cewek", "Sensei", "S"], ["S2", "Olif (Sensei)", "Sensei", "cewek", "Sensei", "S"]]};
+const FM = DATA.FM, P = DATA.P;
+const TG = {C:'Cosplay',K:'Ketua',U:'Happi Udinus',H:'Happi Japan Foundation',S:'Sensei'};
+const CLS = {C:'c',K:'k',U:'u',H:'h',S:'s'};
+const NAME = {}; P.forEach(p => NAME[p[0]] = p);
 
-// Data penampil
-const P=[["1","Galoh Zezsira","Happi","cewek","HAPPI UDINUS"],["2","Elifia Kintania Marsasi","Cosplay (Kobeni)","cewek","COS"],["3","Arshavin Bintang Wibowo","Ketua (Natsuki Subaru)","cowok","KETUA"],["4","Kiky Galang Wijaya Mukti","Cosplay (Yuta)","cowok","COS"],["5","Gian Raisa Putra","Happi","cowok","HAPPI UDINUS"],["6","Muhammad Iqbal C.","Happi","cowok","HAPPI UDINUS"],["7","Helsa Amara Rayta","Cosplay (Rikka)","cewek","COS"],["8","Marischa Adistya Putri","Cosplay (Asa Mitaka)","cewek","COS"],["9","Damar Adithya Pratama","Cosplay (Oyakopon)","cowok","COS"],["10","Cewek kelas 12 (nama belum diisi)","Happi","cewek","HAPPI UDINUS"],["11","Adinda Nesha Aizhatrian","Happi","cewek","HAPPI"],["12","Eka Maharani Putri H","Happi","cewek","HAPPI"],["13","Anggia Noviana Putri","Cosplay (Ada Wong), pencatat centang","cewek","COS"],["14","Aprilia Nur Chasa Wulandari","Cosplay (Touko)","cewek","COS"],["15","Auliya Nurul Mustofiya","Cosplay (Kaoruko)","cewek","COS"],["16","Nazwa Azzahra","Happi","cewek","HAPPI"],["17","Alimah Qian Nirmala W.","Happi","cewek","HAPPI"],["18","Trias Mihida P.","Happi","cowok","HAPPI"],["19","Pandu Satrio Hikmawan","Happi","cowok","HAPPI"],["20","Fikri Nashir Tsaqif","Happi","cowok","HAPPI"],["21","Silviana Intan Putri Widowan","Cosplay (Bocchi)","cewek","COS"],["22","Neysa Najla Avisa","Cosplay (Miya)","cewek","COS"],["23","Lizal Achsannaufal Albar","Happi","cowok","HAPPI"],["24","Rifan Akbar Maulana","Happi, pencatat centang","cowok","HAPPI"],["25","Muhammad Rizki Putra","Happi","cowok","HAPPI"],["26","Handika Listiyanto","Happi","cowok","HAPPI UDINUS"],["27","Naufal Mahendra","Happi","cowok","HAPPI UDINUS"],["S1","Nanako (Sensei)","Sensei","cewek","SENSEI"],["S2","Olif (Sensei)","Sensei","cewek","SENSEI"]];
-function renderP(f){
- const rows=P.filter(p=>f==='all'||p[3]===f||p[4]===f).map(p=>`<tr><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3]==='cewek'?'Cewek':'Cowok'}</td></tr>`).join('');
- document.getElementById('tp').innerHTML='<tr><th>No</th><th>Nama</th><th>Peran</th><th>Kelamin</th></tr>'+rows;}
-renderP('all');
-document.querySelectorAll('#fil .btn').forEach(b=>b.onclick=()=>{document.querySelectorAll('#fil .btn').forEach(x=>x.classList.remove('on'));b.classList.add('on');renderP(b.dataset.f)});
+/* Hitung mundur */
+const target = new Date('2026-12-17T08:00:00+07:00');
+const cnt = document.getElementById('count');
+function tick(){
+  const d = target - new Date();
+  if (d <= 0) { cnt.innerHTML = '<div style="grid-column:1/-1"><b>Hari ini!</b><small>Penampilan Soran Bushi</small></div>'; return; }
+  const days = Math.floor(d/864e5), h = Math.floor(d%864e5/36e5), m = Math.floor(d%36e5/6e4), s = Math.floor(d%6e4/1e3);
+  cnt.innerHTML = [[days,'Hari'],[h,'Jam'],[m,'Menit'],[s,'Detik']].map(([v,l]) => `<div><b>${String(v).padStart(2,'0')}</b><small>${l}</small></div>`).join('');
+}
+tick(); setInterval(tick, 1000);
 
-// Absensi
-const A=["Achmad Fahri Hakim","Adinda Nesha A","Alimah Qian Nirmala W.","Anggia Noviana P.","Aprilia Nur Chasa W.","Arshavin Bintang Wibowo","Auliya Nurul Mustofiya","Daffa Alifian A'lal Adha","Damar Adithya Pratama","Eka Maharani Putri H","Elifia Kintania Marsasi","Fikri Nashir Tsaqif","Galoh Zezsira","Gian Raisa Putra","Handika Listiyanto","Helsa Amara Rayta","Kiky Galang Wijaya Mukti","Lizal Achsannaufal Albar","Marischa Adistya P.","Muhammad Iqbal C.","Muhammad Rizki Putra","Muhammad Yusuf","Naufal Mahendra","Neysa Najla Avisa","Nazwa Azzahra","Pandu Satrio Hikmawan","Rifan Akbar Maulana","Shidqi Jabbar Alauddin","Silviana Intan P.W.","Trias Mihida P.","Yosafat Gilbram Alkatri"];
-const NT=["Achmad Fahri Hakim","Daffa Alifian A'lal Adha","Shidqi Jabbar Alauddin","Yosafat Gilbram Alkatri"];
-function renderA(q){
- const rows=A.map((n,i)=>[i+1,n]).filter(([i,n])=>n.toLowerCase().includes(q.toLowerCase())).map(([i,n])=>`<tr><td>${i}</td><td>${n}</td><td>${NT.includes(n)?'<span class="pill">Tidak mengikuti penampilan</span>':'<span class="pill ok">Tampil</span>'}</td><td>☐</td></tr>`).join('');
- document.getElementById('ta').innerHTML='<tr><th>No</th><th>Nama</th><th>Keterangan</th><th>Hadir</th></tr>'+rows;}
-renderA('');
-document.getElementById('cari').oninput=e=>renderA(e.target.value);
-
-// Urutan pengganti
-const PG=[['Ketua','部長 · Buchō'],['Wakil ketua','副部長 · Fuku-buchō'],['Ketua seksi humas','広報 · Kōhō'],['Sekretaris 1','書記 · Shoki'],['Sekretaris 2','書記 · Shoki'],['Bendahara','会計 · Kaikei'],['Ketua sarana prasarana','施設 · Shisetsu'],['Wakil ketua seksi humas','広報 · Kōhō'],['Wakil sarana prasarana','施設 · Shisetsu'],['3 anggota seksi humas (diacak 3 kali)','広報 · Kōhō'],['3 anggota sarana prasarana (diacak 3 kali)','施設 · Shisetsu'],['Ditunjuk secara acak','—']];
-document.getElementById('pengganti').innerHTML=PG.map((p,i)=>`<div class="card"><span class="tag">${i+1}</span><b>${p[0]}</b><div style="color:var(--grey)">${p[1]}</div></div>`).join('');
-
-// Formasi interaktif
-const FM=[["1",290,430,'U','c'],["2",370,430,'C','c'],["3",450,430,'K','b'],["4",530,430,'C','b'],["5",610,430,'U','b'],["6",290,350,'U','b'],["7",370,350,'C','c'],["8",450,350,'C','c'],["9",530,350,'C','b'],["10",610,350,'U','c'],["11",210,270,'H','c'],["12",290,270,'H','c'],["13",370,270,'C','c'],["14",450,270,'C','c'],["15",530,270,'C','c'],["16",610,270,'H','c'],["17",690,270,'H','c'],["18",170,190,'H','b'],["19",250,190,'H','b'],["20",330,190,'H','b'],["21",410,190,'C','c'],["22",490,190,'C','c'],["23",570,190,'H','b'],["24",650,190,'H','b'],["25",730,190,'H','b'],["26",410,110,'U','b'],["27",490,110,'U','b'],["S1",410,494,'S','c'],["S2",490,494,'S','c']];
-const TG={K:'Ketua',C:'Cosplay',H:'Happi',S:'Sensei'};
-const NAME={};P.forEach(p=>NAME[p[0]]=p[1]);
-const pitch=document.getElementById('pitch');
-FM.forEach(([n,px,py,t,g])=>{
- const d=document.createElement('div');
- d.className='pl '+({K:'k',S:'s',H:'h',U:'u',C:'b'}[t]);
- d.style.left=((450+(px-450)*0.85)/900*100)+'%';
- d.style.top=((5.55-(430-py)*0.011)/7.5*100)+'%';
- d.innerHTML=n+'<small>'+t+'</small>';
- d.onclick=()=>{document.getElementById('info').innerHTML=`<b>#${n} · ${NAME[n]||'Ketua'}</b><br>${TG[t]} · ${g==='c'?'Cewek':'Cowok'}`};
- pitch.appendChild(d);
+/* Formasi */
+const pitch = document.getElementById('pitch');
+FM.forEach(([n, px, py, t]) => {
+  const el = document.createElement('div');
+  el.className = 'pl ' + CLS[t];
+  el.style.left = ((450 + (px - 450) * 0.85) / 900 * 100) + '%';
+  el.style.top = ((5.55 - (430 - py) * 0.011) / 7.5 * 100) + '%';
+  el.innerHTML = n + '<small>' + (t === 'U' ? 'UDINUS' : t === 'H' ? 'HAPPI' : t === 'C' ? 'COS' : t === 'K' ? 'KETUA' : 'SENSEI') + '</small>';
+  el.onclick = () => {
+    document.querySelectorAll('.pl.on').forEach(x => x.classList.remove('on'));
+    el.classList.add('on');
+    const p = NAME[n] || [n, '—', '—', '—', TG[t] || '—', t];
+    document.getElementById('info').innerHTML = `<b>No. ${n} · ${p[1]}</b><br>${p[2]} · ${p[4]}`;
+  };
+  pitch.appendChild(el);
 });
 
-// Navigasi aktif dan animasi muncul
-const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');const id=e.target.id;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{threshold:.15});
-document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-const toTop=document.getElementById('top');
-window.addEventListener('scroll',()=>toTop.classList.toggle('show',scrollY>600));
-toTop.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+/* Daftar penampil */
+function renderP(f){
+  const rows = P.filter(p => f === 'all' || p[5] === f).map(p =>
+    `<tr><td>${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td><td>${p[3].startsWith('cewek') ? 'Cewek' : 'Cowok'}</td></tr>`).join('');
+  document.getElementById('tp').innerHTML = rows || '<tr><td colspan="4">Tidak ada data</td></tr>';
+}
+renderP('all');
+document.querySelectorAll('#fil .chip').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#fil .chip').forEach(x => x.classList.remove('on'));
+  b.classList.add('on');
+  renderP(b.dataset.f);
+});
+
+/* Daftar anggota (31, abjad) */
+const MEMBERS = ["Achmad Fahri Hakim","Adinda Nesha Aizhatrian","Alimah Qian Nirmala W.","Anggia Noviana Putri","Aprilia Nur Chasa Wulandari","Arshavin Bintang Wibowo","Auliya Nurul Mustofiya","Cewek kelas 12 (belum diisi)","Daffa Alifian A'lal Adha","Damar Adithya Pratama","Eka Maharani Putri H","Elifia Kintania Marsasi","Fikri Nashir Tsaqif","Galoh Zezsira","Gian Raisa Putra","Handika Listiyanto","Helsa Amara Rayta","Kiky Galang Wijaya Mukti","Lizal Achsannaufal Albar","Marischa Adistya Putri","Muhammad Iqbal C.","Muhammad Rizki Putra","Naufal Mahendra","Nazwa Azzahra","Neysa Najla Avisa","Pandu Satrio Hikmawan","Rifan Akbar Maulana","Shidqi Jabbar Alauddin","Silviana Intan Putri Widowan","Trias Mihida P.","Yosafat Gilbram Alkatri"].sort((a,b)=>a.localeCompare(b,'id'));
+const NOPERF = ["Achmad Fahri Hakim","Daffa Alifian A'lal Adha","Shidqi Jabbar Alauddin","Yosafat Gilbram Alkatri"];
+function renderM(q){
+  const list = MEMBERS.filter(n => n.toLowerCase().includes(q.toLowerCase()));
+  document.getElementById('mem').innerHTML = list.length ? list.map(n => {
+    const ini = n.split(' ').filter(w => /^[A-Za-z]/.test(w)).slice(0,2).map(w => w[0]).join('').toUpperCase();
+    const np = NOPERF.includes(n);
+    return `<div><span class="av">${ini}</span><span>${n}</span><span class="dot ${np ? 'no' : 'ok'}">${np ? 'Dokumentasi' : 'Penampil'}</span></div>`;
+  }).join('') : '<div class="empty">Nama tidak ditemukan</div>';
+}
+renderM('');
+document.getElementById('cari').oninput = e => renderM(e.target.value);
+
+/* Reveal dan navigasi aktif */
+const obs = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) {
+    e.target.classList.add('in');
+    document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }
+}), {threshold: .12});
+document.querySelectorAll('section').forEach(s => { s.classList.add('reveal'); obs.observe(s); });
+const toTop = document.getElementById('top');
+window.addEventListener('scroll', () => toTop.classList.toggle('show', scrollY > 600), {passive: true});
+toTop.onclick = () => scrollTo({top: 0, behavior: 'smooth'});
 </script>
 </body>
 </html>
